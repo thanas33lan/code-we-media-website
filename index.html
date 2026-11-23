@@ -27,16 +27,6 @@
         <a class="brand" href="#home" aria-label="Code We Media home">
           <img src="codewemedia.png" alt="Code We Media" />
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Open navigation"
-          aria-expanded="false"
-          aria-controls="primary-navigation"
-        >
-          <span></span>
-          <span></span>
-        </button>
         <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
           <a href="#services">Services</a>
           <a href="#systems">Business systems</a>
@@ -49,6 +39,38 @@
             </svg>
           </a>
         </nav>
+        <div class="nav-actions">
+          <div class="language-picker">
+            <button
+              class="language-toggle"
+              type="button"
+              aria-label="Choose language"
+              aria-expanded="false"
+              aria-controls="language-menu"
+            >
+              <span class="language-current" aria-hidden="true">EN</span>
+              <span aria-hidden="true">⌄</span>
+            </button>
+            <div class="language-menu" id="language-menu" role="menu" hidden>
+              <button type="button" role="menuitem" data-language="en">English</button>
+              <button type="button" role="menuitem" data-language="ta">தமிழ்</button>
+              <button type="button" role="menuitem" data-language="hi">हिन्दी</button>
+              <button type="button" role="menuitem" data-language="ml">മലയാളം</button>
+              <button type="button" role="menuitem" data-language="kn">ಕನ್ನಡ</button>
+              <button type="button" role="menuitem" data-language="te">తెలుగు</button>
+            </div>
+          </div>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -56,7 +78,7 @@
       <section class="hero section-shell" id="home">
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-dot"></span> A digital studio for doers</p>
-          <h1>Good ideas.<br />Made <span>useful.</span></h1>
+          <h1>Good ideas.<br /><span>Made useful.</span></h1>
           <p class="hero-intro">
             We turn ambitious ideas into thoughtful digital products that make
             everyday business work better.
@@ -292,7 +314,7 @@
         <div class="section-shell about-inner">
           <div class="about-copy">
             <p class="eyebrow"><span class="eyebrow-dot"></span> About Code We Media</p>
-            <h2>Technology that<br />understands <span>people.</span></h2>
+            <h2>Technology that understands people.</h2>
             <p>
               We’re a digital solutions team helping businesses turn everyday
               challenges into useful apps, websites, AI tools, e-commerce
@@ -341,7 +363,7 @@
       <section class="approach section-shell section-space" id="approach">
         <div class="approach-heading">
           <p class="eyebrow"><span class="eyebrow-dot"></span> A clear path forward</p>
-          <h2>Good work comes<br />from <span>good teamwork.</span></h2>
+          <h2>Good work comes from good teamwork.</h2>
           <p>We keep the process human, collaborative, and focused on what you need to move forward.</p>
         </div>
         <div class="approach-steps">
@@ -370,7 +392,7 @@
         <div class="section-shell contact-inner">
           <div class="contact-copy">
             <p class="eyebrow"><span class="eyebrow-dot"></span> Ideas welcome here</p>
-            <h2>Let’s build<br />what’s <span>next.</span></h2>
+            <h2>Let’s build what’s next.</h2>
             <p>Tell us what you’re thinking. We’ll help you find a practical way to bring it to life.</p>
             <div class="contact-details">
               <div class="contact-detail">

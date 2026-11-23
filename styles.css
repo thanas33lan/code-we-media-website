@@ -95,11 +95,83 @@ svg {
   height: auto;
 }
 
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.language-picker {
+  position: relative;
+}
+
+.language-toggle {
+  display: inline-flex;
+  min-width: 62px;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.language-toggle:hover,
+.language-toggle[aria-expanded="true"] {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.language-menu {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 10px);
+  right: 0;
+  display: grid;
+  min-width: 190px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 4px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  box-shadow: 0 12px 30px rgb(0 31 67 / 14%);
+}
+
+.language-menu[hidden] {
+  display: none;
+}
+
+.language-menu button {
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.language-menu button:hover,
+.language-menu button:focus-visible {
+  background: #edf6fc;
+  color: var(--blue);
+}
+
 .primary-nav {
   display: flex;
   align-items: center;
-  gap: 38px;
-  font-size: 13px;
+  margin-left: auto;
+  margin-right: 24px;
+  gap: 16px;
+  font-size: 12px;
   font-weight: 600;
 }
 
@@ -2246,7 +2318,8 @@ svg {
   }
 
   .primary-nav {
-    gap: 23px;
+    gap: 14px;
+    font-size: 11px;
   }
 
   .hero {
@@ -2331,6 +2404,22 @@ svg {
     min-height: 72px;
   }
 
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .language-toggle {
+    min-width: 54px;
+    min-height: 40px;
+  }
+
+  .language-menu {
+    min-width: 128px;
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 4px;
+  }
+
   .brand img {
     width: 116px;
   }
@@ -2371,8 +2460,9 @@ svg {
     left: 0;
     display: none;
     align-items: stretch;
+    margin: 0;
     gap: 0;
-    padding: 6px 20px 20px;
+    padding: 6px 20px 14px;
     border-bottom: 1px solid var(--line);
     background: var(--paper);
   }
@@ -2383,13 +2473,13 @@ svg {
   }
 
   .primary-nav > a:not(.nav-cta) {
-    padding: 15px 0;
+    padding: 10px 0;
     border-bottom: 1px solid var(--line);
   }
 
   .nav-cta {
     align-self: flex-start;
-    margin-top: 15px;
+    margin-top: 10px;
   }
 
   .hero {
@@ -2713,6 +2803,14 @@ svg {
     margin-top: 0;
     font-size: 8px;
   }
+}
+
+html:lang(ta) *,
+html:lang(hi) *,
+html:lang(ml) *,
+html:lang(kn) *,
+html:lang(te) * {
+  letter-spacing: normal;
 }
 
 @media (max-width: 390px) {
