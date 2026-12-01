@@ -19,6 +19,11 @@ const translations = {
   "Services": ["Services", "சேவைகள்", "सेवाएँ", "സേവനങ്ങൾ", "ಸೇವೆಗಳು", "సేవలు"],
   "Business systems": ["Business systems", "வணிக அமைப்புகள்", "व्यावसायिक प्रणालियाँ", "ബിസിനസ് സംവിധാനങ്ങൾ", "ವ್ಯವಹಾರ ವ್ಯವಸ್ಥೆಗಳು", "వ్యాపార వ్యవస్థలు"],
   "About us": ["About us", "எங்களைப் பற்றி", "हमारे बारे में", "ഞങ്ങളെക്കുറിച്ച്", "ನಮ್ಮ ಬಗ್ಗೆ", "మా గురించి"],
+  "Billora app": ["Billora app", "Billora செயலி", "Billora ऐप", "Billora ആപ്പ്", "Billora ಆ್ಯಪ್", "Billora యాప్"],
+  "Our product": ["Our product", "எங்கள் தயாரிப்பு", "हमारा प्रोडक्ट", "ഞങ്ങളുടെ ഉൽപ്പന്നം", "ನಮ್ಮ ಉತ್ಪನ್ನ", "మా ఉత్పత్తి"],
+  "Billing for busy shops.": ["Billing for busy shops.", "பரபரப்பான கடைகளுக்கான பில்லிங்.", "व्यस्त दुकानों के लिए बिलिंग।", "തിരക്കുള്ള കടകൾക്കുള്ള ബില്ലിംഗ്.", "ಬ್ಯುಸಿ ಅಂಗಡಿಗಳಿಗೆ ಬಿಲ್ಲಿಂಗ್.", "రద్దీ దుకాణాల కోసం బిల్లింగ్."],
+  "GST bills, dues, stock and WhatsApp bill sharing — in one Android app.": ["GST bills, dues, stock and WhatsApp bill sharing — in one Android app.", "GST பில்கள், நிலுவைகள், இருப்பு, WhatsApp பில் பகிர்வு — ஒரே Android செயலியில்.", "GST बिल, बकाया, स्टॉक और WhatsApp पर बिल — एक ही Android ऐप में।", "GST ബില്ലുകൾ, കുടിശ്ശിക, സ്റ്റോക്ക്, WhatsApp ബിൽ ഷെയറിംഗ് — ഒരൊറ്റ Android ആപ്പിൽ.", "GST ಬಿಲ್‌ಗಳು, ಬಾಕಿ, ಸ್ಟಾಕ್ ಮತ್ತು WhatsApp ಬಿಲ್ ಹಂಚಿಕೆ — ಒಂದೇ Android ಆ್ಯಪ್‌ನಲ್ಲಿ.", "GST బిల్లులు, బాకీలు, స్టాక్, WhatsApp బిల్ షేరింగ్ — ఒకే Android యాప్‌లో."],
+  "Explore Billora": ["Explore Billora", "Billora-வைப் பாருங்கள்", "Billora देखें", "Billora കാണൂ", "Billora ನೋಡಿ", "Billora చూడండి"],
   "Our approach": ["Our approach", "எங்கள் அணுகுமுறை", "हमारा तरीका", "ഞങ്ങളുടെ സമീപനം", "ನಮ್ಮ ವಿಧಾನ", "మా విధానం"],
   "Contact us": ["Contact us", "தொடர்புகொள்ளுங்கள்", "संपर्क करें", "ഞങ്ങളെ ബന്ധപ്പെടുക", "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ", "మమ్మల్ని సంప్రదించండి"],
   "Main navigation": ["Main navigation", "முதன்மை வழிசெலுத்தல்", "मुख्य नेविगेशन", "പ്രധാന നാവിഗേഷൻ", "ಮುಖ್ಯ ನ್ಯಾವಿಗೇಶನ್", "ప్రధాన నావిగేషన్"],
@@ -197,6 +202,12 @@ const pageDescriptions = {
   kn: "ಕೋಡ್ ವೀ ಮೀಡಿಯಾ ಉಪಯುಕ್ತ ಮೊಬೈಲ್ ಆ್ಯಪ್‌ಗಳು, ವೆಬ್‌ಸೈಟ್‌ಗಳು, AI ಪರಿಹಾರಗಳು, ಇ-ಕಾಮರ್ಸ್ ಅನುಭವಗಳು ಮತ್ತು ವ್ಯವಹಾರ ವ್ಯವಸ್ಥೆಗಳನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ.",
   te: "కోడ్ వీ మీడియా ఉపయోగకరమైన మొబైల్ యాప్‌లు, వెబ్‌సైట్‌లు, AI పరిష్కారాలు, ఈ-కామర్స్ అనుభవాలు, వ్యాపార వ్యవస్థలను రూపొందిస్తుంది.",
 };
+
+// Extra pages (e.g. /billora/) can register their own copy before this script runs.
+const pageConfig = window.cwmPage || {};
+Object.assign(translations, pageConfig.translations);
+Object.assign(pageTitles, pageConfig.titles);
+Object.assign(pageDescriptions, pageConfig.descriptions);
 
 function normalizedText(value) {
   return value.replace(/\s+/g, " ").trim();

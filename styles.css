@@ -3019,3 +3019,104 @@ html:lang(te) * {
     transform: none;
   }
 }
+
+/* Billora product band (homepage) */
+.product-band {
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, #f5fbff, #f1fcfb);
+}
+
+.product-band-inner {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.product-band-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(140deg, #3b82f6 0%, #2563eb 55%, #1e40af 100%);
+  box-shadow: 0 10px 22px -10px rgb(37 99 235 / 70%);
+}
+
+.product-band-icon svg {
+  width: 27px;
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.product-band-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.product-band-kicker {
+  color: #64758a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.product-band-copy strong {
+  font-family: var(--display);
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.product-band-copy strong span {
+  color: var(--blue);
+}
+
+.product-band-text {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.product-band-cta {
+  display: inline-flex;
+  min-height: 46px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  padding: 0 19px;
+  border-radius: 4px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.product-band-inner:hover .product-band-cta {
+  background: var(--blue);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 720px) {
+  .product-band-inner {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .product-band-copy {
+    flex: 1 1 200px;
+  }
+
+  .product-band-cta {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+  }
+}
