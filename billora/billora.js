@@ -2,7 +2,7 @@
 // Order: [en, ta, hi, ml, kn, te]. Keys must match the English text exactly.
 window.cwmPage = {
   titles: {
-    en: "Billora — Billing app for your shop | Code We Media",
+    en: "Billora — GST billing app for shops | CodeWeMedia",
     ta: "Billora — உங்கள் கடைக்கான பில்லிங் செயலி | கோட் வீ மீடியா",
     hi: "Billora — आपकी दुकान के लिए बिलिंग ऐप | कोड वी मीडिया",
     ml: "Billora — നിങ്ങളുടെ കടയ്ക്കുള്ള ബില്ലിംഗ് ആപ്പ് | കോഡ് വീ മീഡിയ",
@@ -10,7 +10,7 @@ window.cwmPage = {
     te: "Billora — మీ దుకాణానికి బిల్లింగ్ యాప్ | కోడ్ వీ మీడియా",
   },
   descriptions: {
-    en: "Billora is a mobile billing app for shops: GST and cash bills, credit and dues, stock alerts, customers, suppliers and WhatsApp bill sharing. Download for Android.",
+    en: "Make GST and cash bills from your phone, share bills and receipts on WhatsApp, track customer dues, stock and purchases. Free Android app for shops.",
     ta: "Billora கடைகளுக்கான மொபைல் பில்லிங் செயலி: GST மற்றும் ரொக்க பில்கள், கடன் நிலுவை, இருப்பு எச்சரிக்கை, வாடிக்கையாளர்கள், சப்ளையர்கள், WhatsApp பில் பகிர்வு. Android-க்கு பதிவிறக்குங்கள்.",
     hi: "Billora दुकानों के लिए मोबाइल बिलिंग ऐप है: GST और नकद बिल, उधार और बकाया, स्टॉक अलर्ट, ग्राहक, सप्लायर और WhatsApp पर बिल भेजना। Android के लिए डाउनलोड करें।",
     ml: "Billora കടകൾക്കുള്ള മൊബൈൽ ബില്ലിംഗ് ആപ്പ്: GST, ക്യാഷ് ബില്ലുകൾ, ക്രെഡിറ്റ്, കുടിശ്ശിക, സ്റ്റോക്ക് അലേർട്ട്, ഉപഭോക്താക്കൾ, സപ്ലയർമാർ, WhatsApp ബിൽ ഷെയറിംഗ്. Android-നായി ഡൗൺലോഡ് ചെയ്യൂ.",
@@ -30,7 +30,7 @@ window.cwmPage = {
       "క్షణాల్లో GST, నగదు బిల్లులు చేయండి, ఎవరు ఎంత బాకీ ఉన్నారో చూడండి, స్టాక్‌ను గమనించండి, ప్రతి బిల్లును నేరుగా WhatsApp‌కి పంపండి — అన్నీ మీ ఫోన్ నుండే.",
     ],
     "See what it does": ["See what it does", "என்ன செய்யும் என்று பாருங்கள்", "देखें यह क्या करता है", "എന്തൊക്കെ ചെയ്യുമെന്ന് കാണൂ", "ಇದು ಏನು ಮಾಡುತ್ತದೆ ನೋಡಿ", "ఇది ఏమి చేస్తుందో చూడండి"],
-    "Version 1.3.1": ["Version 1.3.1", "பதிப்பு 1.3.1", "संस्करण 1.3.1", "പതിപ്പ് 1.3.1", "ಆವೃತ್ತಿ 1.3.1", "వెర్షన్ 1.3.1"],
+    "Version 1.3.2": ["Version 1.3.2", "பதிப்பு 1.3.2", "संस्करण 1.3.2", "പതിപ്പ് 1.3.2", "ಆವೃತ್ತಿ 1.3.2", "వెర్షన్ 1.3.2"],
     "Free download · APK": ["Free download · APK", "இலவச பதிவிறக்கம் · APK", "मुफ़्त डाउनलोड · APK", "സൗജന്യ ഡൗൺലോഡ് · APK", "ಉಚಿತ ಡೌನ್‌ಲೋಡ್ · APK", "ఉచిత డౌన్‌లోడ్ · APK"],
 
     "Already running the counter at": ["Already running the counter at", "ஏற்கனவே இங்கே கவுண்டரை நடத்துகிறது", "पहले से यहाँ काउंटर चला रहा है", "ഇതിനകം ഇവിടെ കൗണ്ടർ നടത്തുന്നു", "ಈಗಾಗಲೇ ಇಲ್ಲಿ ಕೌಂಟರ್ ನಡೆಸುತ್ತಿದೆ", "ఇప్పటికే ఇక్కడ కౌంటర్ నడుపుతోంది"],

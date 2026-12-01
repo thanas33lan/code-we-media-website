@@ -37,7 +37,7 @@ const translations = {
   "Low-stock alerts before you run out": ["Low-stock alerts before you run out", "தீரும் முன்பே குறைந்த இருப்பு எச்சரிக்கை", "ख़त्म होने से पहले कम स्टॉक अलर्ट", "തീരുന്നതിന് മുമ്പേ സ്റ്റോക്ക് അലേർട്ട്", "ಮುಗಿಯುವ ಮೊದಲೇ ಕಡಿಮೆ ಸ್ಟಾಕ್ ಎಚ್ಚರಿಕೆ", "అయిపోకముందే తక్కువ స్టాక్ హెచ్చరిక"],
   "Trusted at the counter of": ["Trusted at the counter of", "நம்பிக்கையுடன் பயன்படுத்துவது", "भरोसे से इस्तेमाल करते हैं", "വിശ്വസിച്ച് ഉപയോഗിക്കുന്നത്", "ನಂಬಿಕೆಯಿಂದ ಬಳಸುತ್ತಿರುವವರು", "నమ్మకంగా వాడుతున్నది"],
   "Vendhan Auto Spares ↗": ["Vendhan Auto Spares ↗", "வேந்தன் ஆட்டோ ஸ்பேர்ஸ் ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗"],
-  "v1.3.1 · 4.8 MB · Free download": ["v1.3.1 · 4.8 MB · Free download", "v1.3.1 · 4.8 MB · இலவச பதிவிறக்கம்", "v1.3.1 · 4.8 MB · मुफ़्त डाउनलोड", "v1.3.1 · 4.8 MB · സൗജന്യ ഡൗൺലോഡ്", "v1.3.1 · 4.8 MB · ಉಚಿತ ಡೌನ್‌ಲೋಡ್", "v1.3.1 · 4.8 MB · ఉచిత డౌన్‌లోడ్"],
+  "v1.3.2 · 4.8 MB · Free download": ["v1.3.2 · 4.8 MB · Free download", "v1.3.2 · 4.8 MB · இலவச பதிவிறக்கம்", "v1.3.2 · 4.8 MB · मुफ़्त डाउनलोड", "v1.3.2 · 4.8 MB · സൗജന്യ ഡൗൺലോഡ്", "v1.3.2 · 4.8 MB · ಉಚಿತ ಡೌನ್‌ಲೋಡ್", "v1.3.2 · 4.8 MB · ఉచిత డౌన్‌లోడ్"],
   "Explore Billora": ["Explore Billora", "Billora-வைப் பாருங்கள்", "Billora देखें", "Billora കാണൂ", "Billora ನೋಡಿ", "Billora చూడండి"],
   "Our approach": ["Our approach", "எங்கள் அணுகுமுறை", "हमारा तरीका", "ഞങ്ങളുടെ സമീപനം", "ನಮ್ಮ ವಿಧಾನ", "మా విధానం"],
   "Contact us": ["Contact us", "தொடர்புகொள்ளுங்கள்", "संपर्क करें", "ഞങ്ങളെ ബന്ധപ്പെടുക", "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ", "మమ్మల్ని సంప్రదించండి"],
@@ -201,7 +201,7 @@ const translations = {
 };
 
 const pageTitles = {
-  en: "Code We Media — Digital that moves business forward",
+  en: "CodeWeMedia — Mobile apps, websites, AI and business software",
   ta: "கோட் வீ மீடியா — வணிகத்தை முன்னேற்றும் டிஜிட்டல் தீர்வுகள்",
   hi: "कोड वी मीडिया — कारोबार को आगे बढ़ाने वाला डिजिटल",
   ml: "കോഡ് വീ മീഡിയ — ബിസിനസിനെ മുന്നോട്ട് നയിക്കുന്ന ഡിജിറ്റൽ",
@@ -210,7 +210,7 @@ const pageTitles = {
 };
 
 const pageDescriptions = {
-  en: "Code We Media creates thoughtful mobile apps, websites, AI solutions, e-commerce experiences, and business systems.",
+  en: "CodeWeMedia builds mobile apps, websites, AI solutions, e-commerce stores and business software — including Billora, the GST billing app for shops. Good ideas, made useful.",
   ta: "கோட் வீ மீடியா பயனுள்ள மொபைல் செயலிகள், இணையதளங்கள், AI தீர்வுகள், மின்வணிக அனுபவங்கள் மற்றும் வணிக அமைப்புகளை உருவாக்குகிறது.",
   hi: "कोड वी मीडिया उपयोगी मोबाइल ऐप, वेबसाइट, AI समाधान, ई-कॉमर्स अनुभव और व्यावसायिक प्रणालियाँ बनाता है।",
   ml: "കോഡ് വീ മീഡിയ പ്രയോജനകരമായ മൊബൈൽ ആപ്പുകൾ, വെബ്‌സൈറ്റുകൾ, AI പരിഹാരങ്ങൾ, ഇ-കൊമേഴ്‌സ് അനുഭവങ്ങൾ, ബിസിനസ് സംവിധാനങ്ങൾ എന്നിവ സൃഷ്ടിക്കുന്നു.",
