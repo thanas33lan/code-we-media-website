@@ -961,58 +961,6 @@
   font-size: 12px;
 }
 
-.bl-file .bl-file-hash {
-  display: grid;
-  gap: 6px;
-}
-
-.bl-file-hash dd {
-  text-align: left;
-}
-
-.bl-hash-toggle summary {
-  display: inline-block;
-  padding: 4px 12px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: #fff;
-  color: var(--blue);
-  font-size: 11px;
-  font-weight: 700;
-  cursor: pointer;
-  list-style: none;
-}
-
-.bl-hash-toggle summary::-webkit-details-marker {
-  display: none;
-}
-
-.bl-hash-toggle summary:hover {
-  border-color: rgb(0 97 195 / 35%);
-}
-
-.bl-hash-toggle .bl-hash-hide,
-.bl-hash-toggle[open] .bl-hash-show {
-  display: none;
-}
-
-.bl-hash-toggle[open] .bl-hash-hide {
-  display: inline;
-}
-
-.bl-hash-toggle code {
-  display: block;
-  margin-top: 8px;
-}
-
-.bl-file-hash code {
-  color: #3f5872;
-  font-size: 10.5px;
-  font-weight: 500;
-  line-height: 1.5;
-  word-break: break-all;
-}
-
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1000px) {
