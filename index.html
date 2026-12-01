@@ -17,6 +17,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="billora/billora.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -78,6 +79,11 @@
     <main id="main">
       <section class="hero section-shell" id="home">
         <div class="hero-copy">
+          <a class="hero-launch" href="billora/">
+            <span class="hero-launch-tag">New</span>
+            <span class="hero-launch-text">Billora — our billing app for shops is here</span>
+            <span class="hero-launch-arrow" aria-hidden="true">→</span>
+          </a>
           <p class="eyebrow"><span class="eyebrow-dot"></span> A digital studio for doers</p>
           <h1>Good ideas.<br /><span>Made useful.</span></h1>
           <p class="hero-intro">
@@ -311,19 +317,119 @@
         <div class="systems-decoration" aria-hidden="true">✳</div>
       </section>
 
-      <section class="product-band" aria-labelledby="product-band-title">
-        <a class="section-shell product-band-inner" href="billora/">
-          <span class="product-band-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z" /><path d="M9 7h6M9 11h6M9 15h4" /></svg>
-          </span>
-          <span class="product-band-copy">
-            <span class="product-band-kicker">Our product</span>
-            <strong id="product-band-title"><b>Billora</b> <span>Billing for busy shops.</span></strong>
-            <span class="product-band-text">GST bills, dues, stock and WhatsApp bill sharing — in one Android app.</span>
-          </span>
-          <span class="product-band-cta">Explore Billora <span aria-hidden="true">↗</span></span>
-        </a>
+      <section class="showcase bl-page" id="billora" aria-labelledby="showcase-title">
+        <div class="section-shell showcase-inner">
+          <div class="showcase-copy">
+            <div class="showcase-brand">
+              <span class="bl-appicon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z" /><path d="M9 7h6M9 11h6M9 15h4" /></svg>
+              </span>
+              <span class="showcase-brand-text">
+                <strong>Billora</strong>
+                <small>Android app</small>
+              </span>
+              <span class="showcase-new">New</span>
+            </div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Our product</p>
+            <h2 id="showcase-title">Your shop’s billing,<br /><span>now in your pocket.</span></h2>
+            <p class="showcase-lead">
+              Billora gives busy counters — auto spares, hardware, retail and
+              wholesale — a faster way to bill. Make GST bills in seconds, share
+              them on WhatsApp, collect dues and keep stock in check, all from one
+              Android phone.
+            </p>
+            <ul class="showcase-points">
+              <li><span aria-hidden="true">✓</span>GST and cash bills in seconds</li>
+              <li><span aria-hidden="true">✓</span>Bills shared as PDF on WhatsApp</li>
+              <li><span aria-hidden="true">✓</span>Credit and dues tracked for you</li>
+              <li><span aria-hidden="true">✓</span>Low-stock alerts before you run out</li>
+            </ul>
+            <div class="showcase-actions">
+              <a class="button bl-download" href="downloads/billora.apk" download="Billora.apk">
+                <svg class="bl-android" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 10.5v6.2c0 .7.6 1.3 1.3 1.3H9v2.6a1.2 1.2 0 0 0 2.4 0V18h1.2v2.6a1.2 1.2 0 0 0 2.4 0V18h.7c.7 0 1.3-.6 1.3-1.3v-6.2zM4.8 10.3a1.2 1.2 0 0 0-1.2 1.2v4.6a1.2 1.2 0 0 0 2.4 0v-4.6a1.2 1.2 0 0 0-1.2-1.2m14.4 0a1.2 1.2 0 0 0-1.2 1.2v4.6a1.2 1.2 0 0 0 2.4 0v-4.6a1.2 1.2 0 0 0-1.2-1.2M15.1 4.8l1-1.6a.25.25 0 0 0-.4-.3l-1.1 1.6A6 6 0 0 0 12 4a6 6 0 0 0-2.6.5L8.3 2.9a.25.25 0 0 0-.4.3l1 1.6A5 5 0 0 0 7 9.5h10a5 5 0 0 0-1.9-4.7M9.8 7.6a.6.6 0 1 1 0-1.2.6.6 0 0 1 0 1.2m4.4 0a.6.6 0 1 1 0-1.2.6.6 0 0 1 0 1.2" />
+              </svg>
+                <span class="bl-download-text">
+                  <small>Download for</small>
+                  <strong>Android</strong>
+                </span>
+              </a>
+              <a class="button showcase-explore" href="billora/">
+                Explore Billora
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4.5 10h10m-4-4 4 4-4 4" />
+                </svg>
+              </a>
+            </div>
+            <div class="showcase-proof">
+              <span class="showcase-proof-label">Trusted at the counter of</span>
+              <a href="https://vendhan.codewemedia.com/" target="_blank" rel="noopener">Vendhan Auto Spares ↗</a>
+              <span class="showcase-proof-meta">v1.2.0 · 6.1 MB · Free download</span>
+            </div>
+          </div>
+
+          <div class="bl-stage showcase-stage" aria-label="A preview of the Billora app on a phone">
+            <div class="bl-glow" aria-hidden="true"></div>
+            <div class="bl-ring bl-ring-one" aria-hidden="true"></div>
+            <div class="bl-ring bl-ring-two" aria-hidden="true"></div>
+
+            <div class="bl-phone" aria-hidden="true">
+              <div class="bl-notch"></div>
+              <div class="bl-screen">
+                <div class="bl-app-top">
+                  <span class="bl-app-brand">
+                    <svg viewBox="0 0 24 24"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z" /><path d="M9 7h6M9 11h6M9 15h4" /></svg>
+                    Billora
+                  </span>
+                  <span class="bl-app-avatar">VA</span>
+                </div>
+                <div class="bl-app-sales">
+                  <small>THIS MONTH</small>
+                  <strong>₹4,86,250</strong>
+                  <span class="bl-up">↗ 14% vs last month</span>
+                  <div class="bl-spark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="bl-app-tiles">
+                  <div><small>BALANCE DUE</small><b class="bl-due">₹38,400</b></div>
+                  <div><small>RUNNING LOW</small><b class="bl-warn">7 items</b></div>
+                </div>
+                <div class="bl-app-actions">
+                  <span class="bl-act-main">+ New GST bill</span>
+                  <span>Cash bill</span>
+                </div>
+                <div class="bl-app-list">
+                  <small>RECENT BILLS</small>
+                  <div class="bl-row"><span><b>Murugan Motors</b><em>GST · UPI</em></span><span><b>₹12,480</b><i class="bl-chip-paid">Paid</i></span></div>
+                  <div class="bl-row"><span><b>Selvam Garage</b><em>Credit</em></span><span><b>₹6,920</b><i class="bl-chip-due">Due</i></span></div>
+                  <div class="bl-row"><span><b>Walk-in customer</b><em>Cash</em></span><span><b>₹1,150</b><i class="bl-chip-paid">Paid</i></span></div>
+                </div>
+                <div class="bl-tabbar">
+                  <i class="is-on"></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="bl-float bl-float-wa" aria-hidden="true">
+              <span class="bl-wa-dot">
+                <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></svg>
+              </span>
+              <span><b>Bill sent on WhatsApp</b><small>INV-1048.pdf · 2 pages</small></span>
+            </div>
+            <div class="bl-float bl-float-gst" aria-hidden="true">
+              <small>GST BILL</small>
+              <b>INV-1048</b>
+              <span class="bl-gst-lines"><i></i><i></i><i></i></span>
+              <span class="bl-gst-total"><em>CGST + SGST</em><strong>₹12,480</strong></span>
+            </div>
+            <div class="bl-float bl-float-stock" aria-hidden="true">
+              <span class="bl-stock-ico">!</span>
+              <span><b>Brake shoe set</b><small>Only 3 left</small></span>
+            </div>
+            <p class="bl-stage-note">APP PREVIEW · SAMPLE DATA</p>
+          </div>
+        </div>
       </section>
+
 
       <section class="about-section" id="about">
         <div class="section-shell about-inner">

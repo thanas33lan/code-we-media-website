@@ -3020,103 +3020,245 @@ html:lang(te) * {
   }
 }
 
-/* Billora product band (homepage) */
-.product-band {
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(90deg, #f5fbff, #f1fcfb);
-}
 
-.product-band-inner {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  padding-top: 30px;
-  padding-bottom: 30px;
-}
-
-.product-band-icon {
-  display: grid;
-  width: 56px;
-  height: 56px;
-  flex: 0 0 auto;
-  place-items: center;
-  border-radius: 16px;
-  background: linear-gradient(140deg, #3b82f6 0%, #2563eb 55%, #1e40af 100%);
-  box-shadow: 0 10px 22px -10px rgb(37 99 235 / 70%);
-}
-
-.product-band-icon svg {
-  width: 27px;
-  fill: none;
-  stroke: #fff;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.8;
-}
-
-.product-band-copy {
-  display: grid;
-  gap: 4px;
-}
-
-.product-band-kicker {
-  color: #64758a;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-
-.product-band-copy strong {
-  font-family: var(--display);
-  font-size: clamp(20px, 2.2vw, 26px);
-  font-weight: 600;
-  letter-spacing: -0.03em;
-}
-
-.product-band-copy strong span {
-  color: var(--blue);
-}
-
-.product-band-text {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.product-band-cta {
+/* Billora: hero announcement (homepage) */
+.hero-launch {
   display: inline-flex;
-  min-height: 46px;
-  flex: 0 0 auto;
+  max-width: 100%;
   align-items: center;
   gap: 10px;
-  margin-left: auto;
-  padding: 0 19px;
-  border-radius: 4px;
-  background: var(--ink);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 700;
-  transition: background 180ms ease, transform 180ms ease;
+  margin-bottom: 26px;
+  padding: 5px 14px 5px 5px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background: #fff;
+  box-shadow: 0 10px 26px -18px rgb(0 31 67 / 45%);
+  font-size: 12px;
+  font-weight: 600;
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
-.product-band-inner:hover .product-band-cta {
-  background: var(--blue);
+.hero-launch:hover {
+  border-color: rgb(0 97 195 / 35%);
+  box-shadow: 0 14px 30px -18px rgb(0 97 195 / 55%);
   transform: translateY(-2px);
 }
 
-@media (max-width: 720px) {
-  .product-band-inner {
-    flex-wrap: wrap;
-    gap: 16px;
+.hero-launch-tag {
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--brand-gradient);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-launch-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-launch-arrow {
+  color: var(--blue);
+  transition: transform 180ms ease;
+}
+
+.hero-launch:hover .hero-launch-arrow {
+  transform: translateX(3px);
+}
+
+/* Billora: product showcase (homepage) */
+.showcase {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 85% 30%, rgb(0 212 197 / 12%), transparent 40%),
+    radial-gradient(circle at 10% 90%, rgb(0 97 195 / 8%), transparent 45%),
+    linear-gradient(180deg, #f6fafe 0%, #fff 100%);
+}
+
+.showcase-inner {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding-top: 104px;
+  padding-bottom: 96px;
+}
+
+.showcase-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.showcase-brand-text {
+  display: grid;
+  line-height: 1.15;
+}
+
+.showcase-brand-text strong {
+  font-family: var(--display);
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+
+.showcase-brand-text small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.showcase-new {
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #e6fbf9;
+  color: #00897f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.showcase-copy h2 {
+  margin: 20px 0 0;
+  font-family: var(--display);
+  font-size: clamp(40px, 4.6vw, 60px);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  line-height: 1.03;
+}
+
+.showcase-copy h2 span {
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.showcase-lead {
+  max-width: 520px;
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.showcase-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 22px;
+  max-width: 540px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.showcase-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.45;
+}
+
+.showcase-points li span {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #e6fbf9;
+  color: #00a99d;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.showcase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.button.showcase-explore {
+  min-height: 58px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.button.showcase-explore:hover {
+  border-color: rgb(0 97 195 / 35%);
+  color: var(--blue);
+}
+
+.showcase-proof {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.showcase-proof-label {
+  color: var(--muted);
+}
+
+.showcase-proof a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.showcase-proof a:hover {
+  color: var(--blue);
+}
+
+.showcase-proof-meta {
+  margin-left: auto;
+  color: #74869a;
+  font-weight: 600;
+}
+
+@media (max-width: 1000px) {
+  .showcase-inner {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-top: 80px;
+    padding-bottom: 70px;
   }
 
-  .product-band-copy {
-    flex: 1 1 200px;
-  }
-
-  .product-band-cta {
-    width: 100%;
-    justify-content: center;
+  .showcase-proof-meta {
     margin-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-launch {
+    margin-bottom: 20px;
+    font-size: 11px;
+  }
+
+  .showcase-inner {
+    padding-top: 64px;
+    padding-bottom: 50px;
+  }
+
+  .showcase-points {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase-actions .button {
+    width: 100%;
   }
 }
