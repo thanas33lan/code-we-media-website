@@ -92,6 +92,54 @@
   font-size: 11px;
 }
 
+/* Billora badge: black pill, transparent logo, shining name */
+.bl-appmark {
+  padding: 5px 20px 5px 6px;
+  border-color: rgb(59 130 246 / 35%);
+  background: radial-gradient(120% 140% at 0% 50%, #0b1730 0%, #05070d 55%, #000 100%);
+  box-shadow: 0 0 0 1px rgb(59 130 246 / 12%), 0 14px 36px -14px rgb(37 99 235 / 75%), inset 0 1px 0 rgb(255 255 255 / 8%);
+}
+.showcase-brand.bl-appmark {
+  display: inline-flex;
+  padding: 5px 18px 5px 6px;
+  border: 1px solid rgb(59 130 246 / 35%);
+  border-radius: 40px;
+}
+.bl-appicon.bare {
+  width: 56px;
+  height: 56px;
+  background: none;
+  box-shadow: none;
+}
+.bl-appicon.bare img {
+  object-fit: contain;
+  filter: drop-shadow(0 0 6px rgb(56 140 255 / 55%));
+}
+.bl-appmark strong {
+  background: linear-gradient(100deg, #8ec5ff 0%, #ffffff 18%, #4f9dff 36%, #e9f3ff 50%, #3b82f6 68%, #ffffff 84%, #8ec5ff 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 7px rgb(59 130 246 / 60%));
+  font-size: 20px;
+  font-weight: 700;
+  animation: bl-shine 3.6s linear infinite;
+}
+.bl-appmark small {
+  color: #9fb4d4;
+}
+.bl-appmark .showcase-new {
+  background: rgb(20 184 166 / 16%);
+  color: #5eead4;
+}
+@keyframes bl-shine {
+  to { background-position: -220% center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bl-appmark strong { animation: none; }
+}
+
 .bl-hero h1 {
   max-width: 600px;
   margin: 28px 0 0;
