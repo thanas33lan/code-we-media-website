@@ -128,48 +128,140 @@
             <span class="scene-label-dot"></span>
             <span class="scene-label-text">DIGITAL IDEAS, IN MOTION</span>
           </div>
-          <div class="dashboard-window">
+          <div class="dashboard-window" data-hero-slider>
             <div class="dashboard-toolbar">
               <span class="window-controls"><i></i><i></i><i></i></span>
-              <span class="dashboard-url">CODE WE / WORKSPACE</span>
+              <span class="dashboard-url">
+                <span class="slide-only" data-slide="0">CODE WE / WORKSPACE</span>
+                <span class="slide-only" data-slide="1">CODE WE / WEBSITES</span>
+                <span class="slide-only" data-slide="2">CODE WE / BILLORA</span>
+                <span class="slide-only" data-slide="3">CODE WE / MOBILE APPS</span>
+                <span class="slide-only" data-slide="4">CODE WE / GROWTH</span>
+              </span>
               <span class="toolbar-live"><i></i> LIVE</span>
             </div>
             <div class="dashboard-layout">
-              <div class="dashboard-sidebar" aria-hidden="true">
-                <span class="sidebar-logo">cw</span>
-                <i class="sidebar-active"></i>
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
+              <div class="dashboard-sidebar" role="tablist" aria-label="What we build">
+                <span class="sidebar-logo" aria-hidden="true">cw</span>
+                <button type="button" class="hero-tab" role="tab" data-slide="0" aria-label="Workspace"><span></span></button>
+                <button type="button" class="hero-tab" role="tab" data-slide="1" aria-label="Websites"><span></span></button>
+                <button type="button" class="hero-tab" role="tab" data-slide="2" aria-label="Billing software"><span></span></button>
+                <button type="button" class="hero-tab" role="tab" data-slide="3" aria-label="Mobile apps"><span></span></button>
+                <button type="button" class="hero-tab" role="tab" data-slide="4" aria-label="Online growth"><span></span></button>
               </div>
-              <div class="dashboard-main">
-                <div class="dashboard-greeting">
-                  <span>YOUR WORKSPACE</span>
-                  <span class="dashboard-avatar">cw</span>
-                </div>
-                <h2 class="dashboard-title">
-                  <span>Turn ideas</span>
-                  <span>into impact.</span>
-                </h2>
-                <p class="dashboard-subtitle">Everything your business needs, moving together.</p>
-                <div class="dashboard-metrics">
-                  <div class="dashboard-metric">
-                    <span>ACTIVE PROJECTS</span>
-                    <strong>12</strong>
-                    <i>↗ 18%</i>
+              <div class="dashboard-main hero-slides">
+                <div class="hero-slide slide-workspace" data-slide="0" role="tabpanel">
+                  <div class="dashboard-greeting">
+                    <span>YOUR WORKSPACE</span>
+                    <span class="dashboard-avatar">cw</span>
                   </div>
-                  <div class="dashboard-metric">
-                    <span>THIS MONTH</span>
-                    <strong>+24%</strong>
-                    <i>↗ ON TRACK</i>
+                  <h2 class="dashboard-title">
+                    <span>Turn ideas</span>
+                    <span>into impact.</span>
+                  </h2>
+                  <p class="dashboard-subtitle">Everything your business needs, moving together.</p>
+                  <div class="slide-visual">
+                    <div class="dashboard-metrics">
+                      <div class="dashboard-metric">
+                        <span>ACTIVE PROJECTS</span>
+                        <strong>12</strong>
+                        <i>↗ 18%</i>
+                      </div>
+                      <div class="dashboard-metric">
+                        <span>THIS MONTH</span>
+                        <strong>+24%</strong>
+                        <i>↗ ON TRACK</i>
+                      </div>
+                    </div>
+                    <div class="dashboard-chart">
+                      <div class="chart-heading"><span>YOUR PROGRESS</span><span>THIS MONTH</span></div>
+                      <div class="chart-bars" aria-hidden="true">
+                        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i>
+                      </div>
+                    </div>
                   </div>
                 </div>
-                <div class="dashboard-chart">
-                  <div class="chart-heading"><span>YOUR PROGRESS</span><span>THIS MONTH</span></div>
-                  <div class="chart-bars" aria-hidden="true">
-                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-                    <i></i><i></i><i></i><i></i>
+
+                <div class="hero-slide slide-web" data-slide="1" role="tabpanel">
+                  <div class="dashboard-greeting"><span>YOUR WEBSITE</span><span class="dashboard-avatar">cw</span></div>
+                  <h2 class="dashboard-title"><span>Websites that</span><span>win customers.</span></h2>
+                  <p class="dashboard-subtitle">Fast, beautiful sites that turn visitors into enquiries.</p>
+                  <div class="slide-visual web-visual">
+                    <div class="web-browser" aria-hidden="true">
+                      <div class="web-nav"><b></b><i></i><i></i><i></i><span>Book now</span></div>
+                      <div class="web-hero">
+                        <div class="web-copy"><i class="w1"></i><i class="w2"></i><i class="w3"></i><span class="web-cta">Get started</span></div>
+                        <div class="web-art"><i></i><i></i><i></i></div>
+                      </div>
+                      <div class="web-cards"><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="web-score">
+                      <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="ring-bg" /><circle cx="18" cy="18" r="15" class="ring-fg" /></svg>
+                      <strong>98</strong>
+                      <span>SPEED SCORE</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hero-slide slide-bill" data-slide="2" role="tabpanel">
+                  <div class="dashboard-greeting"><span>BILLING &amp; STOCK</span><span class="dashboard-avatar">cw</span></div>
+                  <h2 class="dashboard-title"><span>Billing made</span><span>effortless.</span></h2>
+                  <p class="dashboard-subtitle">GST bills, stock and payments in one tap.</p>
+                  <div class="slide-visual bill-visual">
+                    <div class="bill-card">
+                      <div class="bill-head"><span>INVOICE #1024</span><span class="bill-gst">GST</span></div>
+                      <div class="bill-line"><span>Engine oil</span><b>₹450</b></div>
+                      <div class="bill-line"><span>Air filter</span><b>₹280</b></div>
+                      <div class="bill-line"><span>Brake pads</span><b>₹1,150</b></div>
+                      <div class="bill-total"><span>TOTAL</span><b>₹1,880</b></div>
+                      <span class="bill-stamp">PAID ✓</span>
+                    </div>
+                    <div class="bill-side">
+                      <div class="bill-chip"><i>✓</i><span>Sent on WhatsApp</span></div>
+                      <div class="bill-chip"><i>₹</i><span>UPI QR on every bill</span></div>
+                      <div class="bill-chip"><i>▦</i><span>Stock updated</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hero-slide slide-app" data-slide="3" role="tabpanel">
+                  <div class="dashboard-greeting"><span>YOUR APP</span><span class="dashboard-avatar">cw</span></div>
+                  <h2 class="dashboard-title"><span>Apps your</span><span>customers love.</span></h2>
+                  <p class="dashboard-subtitle">Android apps that keep your shop in their pocket.</p>
+                  <div class="slide-visual app-visual">
+                    <div class="app-grid" aria-hidden="true">
+                      <i style="--c: #00d4c5">◆</i><i style="--c: #0061c3">●</i><i style="--c: #f59e0b">▲</i>
+                      <i style="--c: #8b5cf6">■</i><i style="--c: #ec4899">♥</i><i style="--c: #12a150">✓</i>
+                    </div>
+                    <div class="app-feed">
+                      <div class="app-toast"><i style="--c: #0061c3">🛒</i><span><b>New order</b>₹640</span></div>
+                      <div class="app-toast"><i style="--c: #12a150">₹</i><span><b>Payment received</b>₹1,250 · UPI</span></div>
+                      <div class="app-toast"><i style="--c: #f59e0b">🚚</i><span><b>Out for delivery</b>12 min</span></div>
+                      <div class="app-rating"><span class="stars" aria-hidden="true">★★★★★</span><b>4.9</b><span>USER RATING</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hero-slide slide-grow" data-slide="4" role="tabpanel">
+                  <div class="dashboard-greeting"><span>YOUR GROWTH</span><span class="dashboard-avatar">cw</span></div>
+                  <h2 class="dashboard-title"><span>Grow online,</span><span>every day.</span></h2>
+                  <p class="dashboard-subtitle">Search, social and e-commerce working together.</p>
+                  <div class="slide-visual grow-visual">
+                    <div class="grow-chart">
+                      <div class="chart-heading"><span>WEBSITE VISITORS</span><span>LAST 30 DAYS</span></div>
+                      <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true">
+                        <defs><linearGradient id="growFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d4c5" stop-opacity=".35" /><stop offset="1" stop-color="#00d4c5" stop-opacity="0" /></linearGradient></defs>
+                        <path class="grow-area" d="M0 52 L20 47 L40 49 L60 40 L80 42 L100 31 L120 34 L140 22 L160 25 L180 12 L200 6 L200 60 L0 60 Z" />
+                        <path class="grow-line" pathLength="100" d="M0 52 L20 47 L40 49 L60 40 L80 42 L100 31 L120 34 L140 22 L160 25 L180 12 L200 6" />
+                      </svg>
+                      <i class="grow-dot" aria-hidden="true"></i>
+                    </div>
+                    <div class="grow-stats">
+                      <div><span>ORDERS</span><strong>+312</strong></div>
+                      <div><span>NEW CUSTOMERS</span><strong>+86%</strong></div>
+                      <div><span>REVIEWS</span><strong>4.8★</strong></div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -177,10 +269,36 @@
           </div>
           <div class="phone-preview">
             <div class="phone-speaker"></div>
-            <div class="phone-app-head"><span>OVERVIEW</span><i>•••</i></div>
-            <p>Good morning</p>
-            <h3>Your business,<br />in sync.</h3>
-            <div class="phone-stat"><span>THIS MONTH</span><strong>+24.8%</strong><i>↗</i></div>
+            <div class="phone-slide" data-slide="0">
+              <div class="phone-app-head"><span>OVERVIEW</span><i>•••</i></div>
+              <p>Good morning</p>
+              <h3>Your business,<br />in sync.</h3>
+              <div class="phone-stat"><span>THIS MONTH</span><strong>+24.8%</strong><i>↗</i></div>
+            </div>
+            <div class="phone-slide" data-slide="1">
+              <div class="phone-app-head"><span>WEBSITE</span><i>•••</i></div>
+              <p>New enquiry</p>
+              <h3>3 calls,<br />5 chats.</h3>
+              <div class="phone-stat"><span>ENQUIRIES</span><strong>+41%</strong><i>↗</i></div>
+            </div>
+            <div class="phone-slide" data-slide="2">
+              <div class="phone-app-head"><span>BILLORA</span><i>•••</i></div>
+              <p>Today’s sales</p>
+              <h3>₹48,250<br />collected.</h3>
+              <div class="phone-stat"><span>BILLS TODAY</span><strong>126</strong><i>↗</i></div>
+            </div>
+            <div class="phone-slide" data-slide="3">
+              <div class="phone-app-head"><span>MY SHOP</span><i>•••</i></div>
+              <p>Order placed</p>
+              <h3>Ready in<br />15 minutes.</h3>
+              <div class="phone-stat"><span>RATING</span><strong>4.9★</strong><i>↗</i></div>
+            </div>
+            <div class="phone-slide" data-slide="4">
+              <div class="phone-app-head"><span>STORE</span><i>•••</i></div>
+              <p>This week</p>
+              <h3>Sales keep<br />climbing.</h3>
+              <div class="phone-stat"><span>ORDERS</span><strong>+312</strong><i>↗</i></div>
+            </div>
             <div class="phone-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           </div>
           <p class="scene-caption">One connected view.<br />More room to grow.</p>
@@ -380,7 +498,7 @@
             <div class="showcase-proof">
               <span class="showcase-proof-label">Trusted at the counter of</span>
               <a href="https://vendhan.codewemedia.com/" target="_blank" rel="noopener">Vendhan Auto Spares ↗</a>
-              <span class="showcase-proof-meta">v1.3.2 · 4.8 MB · Free download</span>
+              <span class="showcase-proof-meta">v1.4.0 · 4.8 MB · Free download</span>
             </div>
           </div>
 

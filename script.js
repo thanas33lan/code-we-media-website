@@ -15,6 +15,71 @@ const languageIndexes = { en: 0, ta: 1, hi: 2, ml: 3, kn: 4, te: 5 };
 const languageCodes = { en: "EN", ta: "TA", hi: "HI", ml: "ML", kn: "KN", te: "TE" };
 
 const translations = {
+  "What we build": ["What we build", "நாங்கள் உருவாக்குபவை", "हम क्या बनाते हैं", "ഞങ്ങൾ നിർമ്മിക്കുന്നത്", "ನಾವು ನಿರ್ಮಿಸುವುದು", "మేము రూపొందించేవి"],
+  "Workspace": ["Workspace", "பணியிடம்", "कार्यक्षेत्र", "പ്രവർത്തനയിടം", "ಕಾರ್ಯಕ್ಷೇತ್ರ", "కార్యక్షేత్రం"],
+  "Websites": ["Websites", "இணையதளங்கள்", "वेबसाइटें", "വെബ്സൈറ്റുകൾ", "ವೆಬ್‌ಸೈಟ್‌ಗಳು", "వెబ్‌సైట్‌లు"],
+  "Billing software": ["Billing software", "பில்லிங் மென்பொருள்", "बिलिंग सॉफ़्टवेयर", "ബില്ലിംഗ് സോഫ്റ്റ്‌വെയർ", "ಬಿಲ್ಲಿಂಗ್ ಸಾಫ್ಟ್‌ವೇರ್", "బిల్లింగ్ సాఫ్ట్‌వేర్"],
+  "Mobile apps": ["Mobile apps", "மொபைல் செயலிகள்", "मोबाइल ऐप्स", "മൊബൈൽ ആപ്പുകൾ", "ಮೊಬೈಲ್ ಆ್ಯಪ್‌ಗಳು", "మొబైల్ యాప్‌లు"],
+  "Online growth": ["Online growth", "ஆன்லைன் வளர்ச்சி", "ऑनलाइन विकास", "ഓൺലൈൻ വളർച്ച", "ಆನ್‌ಲೈನ್ ಬೆಳವಣಿಗೆ", "ఆన్‌లైన్ వృద్ధి"],
+  "CODE WE / WEBSITES": ["CODE WE / WEBSITES", "கோட் வீ / இணையதளங்கள்", "कोड वी / वेबसाइटें", "കോഡ് വീ / വെബ്സൈറ്റുകൾ", "ಕೋಡ್ ವೀ / ವೆಬ್‌ಸೈಟ್‌ಗಳು", "కోడ్ వీ / వెబ్‌సైట్‌లు"],
+  "CODE WE / BILLORA": ["CODE WE / BILLORA", "கோட் வீ / பில்லோரா", "कोड वी / बिलोरा", "കോഡ് വീ / ബില്ലോറ", "ಕೋಡ್ ವೀ / ಬಿಲ್ಲೋರಾ", "కోడ్ వీ / బిల్లోరా"],
+  "CODE WE / MOBILE APPS": ["CODE WE / MOBILE APPS", "கோட் வீ / மொபைல் செயலிகள்", "कोड वी / मोबाइल ऐप्स", "കോഡ് വീ / മൊബൈൽ ആപ്പുകൾ", "ಕೋಡ್ ವೀ / ಮೊಬೈಲ್ ಆ್ಯಪ್‌ಗಳು", "కోడ్ వీ / మొబైల్ యాప్‌లు"],
+  "CODE WE / GROWTH": ["CODE WE / GROWTH", "கோட் வீ / வளர்ச்சி", "कोड वी / विकास", "കോഡ് വീ / വളർച്ച", "ಕೋಡ್ ವೀ / ಬೆಳವಣಿಗೆ", "కోడ్ వీ / వృద్ధి"],
+  "YOUR WEBSITE": ["YOUR WEBSITE", "உங்கள் இணையதளம்", "आपकी वेबसाइट", "നിങ്ങളുടെ വെബ്സൈറ്റ്", "ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್", "మీ వెబ్‌సైట్"],
+  "Websites that": ["Websites that", "வாடிக்கையாளர்களை", "ग्राहकों को जीतने", "ഉപഭോക്താക്കളെ", "ಗ್ರಾಹಕರನ್ನು ಗೆಲ್ಲುವ", "కస్టమర్లను గెలిచే"],
+  "win customers.": ["win customers.", "வெல்லும் இணையதளங்கள்.", "वाली वेबसाइटें।", "നേടുന്ന വെബ്സൈറ്റുകൾ.", "ವೆಬ್‌ಸೈಟ್‌ಗಳು.", "వెబ్‌సైట్‌లు."],
+  "Fast, beautiful sites that turn visitors into enquiries.": ["Fast, beautiful sites that turn visitors into enquiries.", "பார்வையாளர்களை விசாரணைகளாக மாற்றும் வேகமான, அழகான தளங்கள்.", "तेज़, सुंदर साइटें जो विज़िटर्स को पूछताछ में बदलती हैं।", "സന്ദർശകരെ അന്വേഷണങ്ങളാക്കുന്ന വേഗമേറിയ, മനോഹരമായ സൈറ്റുകൾ.", "ಸಂದರ್ಶಕರನ್ನು ವಿಚಾರಣೆಗಳಾಗಿ ಬದಲಿಸುವ ವೇಗದ, ಸುಂದರ ತಾಣಗಳು.", "సందర్శకులను విచారణలుగా మార్చే వేగవంతమైన, అందమైన సైట్‌లు."],
+  "Book now": ["Book now", "இப்போது பதிவு", "अभी बुक करें", "ഇപ്പോൾ ബുക്ക്", "ಈಗ ಬುಕ್", "ఇప్పుడే బుక్"],
+  "Get started": ["Get started", "தொடங்குங்கள்", "शुरू करें", "തുടങ്ങൂ", "ಪ್ರಾರಂಭಿಸಿ", "ప్రారంభించండి"],
+  "SPEED SCORE": ["SPEED SCORE", "வேக மதிப்பெண்", "स्पीड स्कोर", "വേഗ സ്കോർ", "ವೇಗ ಅಂಕ", "వేగ స్కోర్"],
+  "BILLING & STOCK": ["BILLING & STOCK", "பில்லிங் & சரக்கு", "बिलिंग और स्टॉक", "ബില്ലിംഗ് & സ്റ്റോക്ക്", "ಬಿಲ್ಲಿಂಗ್ & ಸ್ಟಾಕ್", "బిల్లింగ్ & స్టాక్"],
+  "Billing made": ["Billing made", "பில்லிங் இனி", "बिलिंग अब", "ബില്ലിംഗ് ഇനി", "ಬಿಲ್ಲಿಂಗ್ ಈಗ", "బిల్లింగ్ ఇక"],
+  "effortless.": ["effortless.", "மிக எளிது.", "बेहद आसान।", "വളരെ എളുപ്പം.", "ಸುಲಭ.", "చాలా సులభం."],
+  "GST bills, stock and payments in one tap.": ["GST bills, stock and payments in one tap.", "ஜிஎஸ்டி பில்கள், சரக்கு, கட்டணங்கள் — ஒரே தொடுதலில்.", "GST बिल, स्टॉक और भुगतान — एक टैप में।", "ജിഎസ്ടി ബില്ലുകൾ, സ്റ്റോക്ക്, പേയ്മെന്റുകൾ — ഒറ്റ ടാപ്പിൽ.", "ಜಿಎಸ್‌ಟಿ ಬಿಲ್‌ಗಳು, ಸ್ಟಾಕ್, ಪಾವತಿಗಳು — ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ.", "జీఎస్టీ బిల్లులు, స్టాక్, చెల్లింపులు — ఒకే ట్యాప్‌లో."],
+  "INVOICE #1024": ["INVOICE #1024", "பில் #1024", "बिल #1024", "ബിൽ #1024", "ಬಿಲ್ #1024", "బిల్లు #1024"],
+  "GST": ["GST", "ஜிஎஸ்டி", "GST", "ജിഎസ്ടി", "ಜಿಎಸ್‌ಟಿ", "జీఎస్టీ"],
+  "Engine oil": ["Engine oil", "இன்ஜின் ஆயில்", "इंजन ऑयल", "എഞ്ചിൻ ഓയിൽ", "ಎಂಜಿನ್ ಆಯಿಲ್", "ఇంజిన్ ఆయిల్"],
+  "Air filter": ["Air filter", "ஏர் ஃபில்டர்", "एयर फ़िल्टर", "എയർ ഫിൽട്ടർ", "ಏರ್ ಫಿಲ್ಟರ್", "ఎయిర్ ఫిల్టర్"],
+  "Brake pads": ["Brake pads", "பிரேக் பேட்கள்", "ब्रेक पैड", "ബ്രേക്ക് പാഡുകൾ", "ಬ್ರೇಕ್ ಪ್ಯಾಡ್‌ಗಳು", "బ్రేక్ ప్యాడ్‌లు"],
+  "TOTAL": ["TOTAL", "மொத்தம்", "कुल", "ആകെ", "ಒಟ್ಟು", "మొత్తం"],
+  "PAID ✓": ["PAID ✓", "செலுத்தப்பட்டது ✓", "भुगतान ✓", "അടച്ചു ✓", "ಪಾವತಿ ✓", "చెల్లించారు ✓"],
+  "Sent on WhatsApp": ["Sent on WhatsApp", "வாட்ஸ்அப்பில் அனுப்பப்பட்டது", "WhatsApp पर भेजा", "വാട്സ്ആപ്പിൽ അയച്ചു", "ವಾಟ್ಸ್‌ಆ್ಯಪ್‌ನಲ್ಲಿ ಕಳುಹಿಸಲಾಗಿದೆ", "వాట్సాప్‌లో పంపబడింది"],
+  "UPI QR on every bill": ["UPI QR on every bill", "ஒவ்வொரு பில்லிலும் UPI QR", "हर बिल पर UPI QR", "എല്ലാ ബില്ലിലും UPI QR", "ಪ್ರತಿ ಬಿಲ್‌ನಲ್ಲೂ UPI QR", "ప్రతి బిల్లుపై UPI QR"],
+  "Stock updated": ["Stock updated", "சரக்கு புதுப்பிக்கப்பட்டது", "स्टॉक अपडेट हुआ", "സ്റ്റോക്ക് പുതുക്കി", "ಸ್ಟಾಕ್ ನವೀಕರಿಸಲಾಗಿದೆ", "స్టాక్ నవీకరించబడింది"],
+  "YOUR APP": ["YOUR APP", "உங்கள் செயலி", "आपका ऐप", "നിങ്ങളുടെ ആപ്പ്", "ನಿಮ್ಮ ಆ್ಯಪ್", "మీ యాప్"],
+  "Apps your": ["Apps your", "வாடிக்கையாளர்கள்", "ग्राहकों को पसंद", "ഉപഭോക്താക്കൾ", "ಗ್ರಾಹಕರು", "కస్టమర్లు"],
+  "customers love.": ["customers love.", "விரும்பும் செயலிகள்.", "आने वाले ऐप्स।", "ഇഷ്ടപ്പെടുന്ന ആപ്പുകൾ.", "ಮೆಚ್ಚುವ ಆ್ಯಪ್‌ಗಳು.", "ఇష్టపడే యాప్‌లు."],
+  "Android apps that keep your shop in their pocket.": ["Android apps that keep your shop in their pocket.", "உங்கள் கடையை அவர்கள் பாக்கெட்டில் வைக்கும் ஆண்ட்ராய்டு செயலிகள்.", "Android ऐप्स जो आपकी दुकान को उनकी जेब में रखें।", "നിങ്ങളുടെ കടയെ അവരുടെ പോക്കറ്റിലെത്തിക്കുന്ന ആൻഡ്രോയിഡ് ആപ്പുകൾ.", "ನಿಮ್ಮ ಅಂಗಡಿಯನ್ನು ಅವರ ಜೇಬಿನಲ್ಲಿಡುವ ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್‌ಗಳು.", "మీ షాప్‌ను వారి జేబులో ఉంచే ఆండ్రాయిడ్ యాప్‌లు."],
+  "New order": ["New order", "புதிய ஆர்டர்", "नया ऑर्डर", "പുതിയ ഓർഡർ", "ಹೊಸ ಆರ್ಡರ್", "కొత్త ఆర్డర్"],
+  "Payment received": ["Payment received", "கட்டணம் பெறப்பட்டது", "भुगतान मिला", "പേയ്മെന്റ് ലഭിച്ചു", "ಪಾವತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ", "చెల్లింపు అందింది"],
+  "Out for delivery": ["Out for delivery", "டெலிவரிக்கு புறப்பட்டது", "डिलीवरी के लिए निकला", "ഡെലിവറിക്കായി പുറപ്പെട്ടു", "ಡೆಲಿವರಿಗೆ ಹೊರಟಿದೆ", "డెలివరీకి బయలుదేరింది"],
+  "12 min": ["12 min", "12 நிமி", "12 मिनट", "12 മിനിറ്റ്", "12 ನಿಮಿಷ", "12 నిమి"],
+  "USER RATING": ["USER RATING", "பயனர் மதிப்பீடு", "यूज़र रेटिंग", "ഉപയോക്തൃ റേറ്റിംഗ്", "ಬಳಕೆದಾರರ ರೇಟಿಂಗ್", "యూజర్ రేటింగ్"],
+  "YOUR GROWTH": ["YOUR GROWTH", "உங்கள் வளர்ச்சி", "आपका विकास", "നിങ്ങളുടെ വളർച്ച", "ನಿಮ್ಮ ಬೆಳವಣಿಗೆ", "మీ వృద్ధి"],
+  "Grow online,": ["Grow online,", "ஆன்லைனில் வளருங்கள்,", "ऑनलाइन बढ़ें,", "ഓൺലൈനിൽ വളരൂ,", "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಬೆಳೆಯಿರಿ,", "ఆన్‌లైన్‌లో ఎదగండి,"],
+  "every day.": ["every day.", "ஒவ்வொரு நாளும்.", "हर दिन।", "എല്ലാ ദിവസവും.", "ಪ್ರತಿದಿನ.", "ప్రతిరోజూ."],
+  "Search, social and e-commerce working together.": ["Search, social and e-commerce working together.", "தேடல், சமூக ஊடகம், இ-காமர்ஸ் — ஒன்றாகச் செயல்படும்.", "सर्च, सोशल और ई-कॉमर्स — एक साथ काम करते हुए।", "സെർച്ച്, സോഷ്യൽ, ഇ-കൊമേഴ്സ് — ഒരുമിച്ച് പ്രവർത്തിക്കുന്നു.", "ಸರ್ಚ್, ಸೋಶಿಯಲ್, ಇ-ಕಾಮರ್ಸ್ — ಒಟ್ಟಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತವೆ.", "సెర్చ్, సోషల్, ఇ-కామర్స్ — కలిసి పనిచేస్తాయి."],
+  "WEBSITE VISITORS": ["WEBSITE VISITORS", "இணையதள வருகையாளர்கள்", "वेबसाइट विज़िटर्स", "വെബ്സൈറ്റ് സന്ദർശകർ", "ವೆಬ್‌ಸೈಟ್ ಸಂದರ್ಶಕರು", "వెబ్‌సైట్ సందర్శకులు"],
+  "LAST 30 DAYS": ["LAST 30 DAYS", "கடந்த 30 நாட்கள்", "पिछले 30 दिन", "കഴിഞ്ഞ 30 ദിവസം", "ಕಳೆದ 30 ದಿನಗಳು", "గత 30 రోజులు"],
+  "NEW CUSTOMERS": ["NEW CUSTOMERS", "புதிய வாடிக்கையாளர்கள்", "नए ग्राहक", "പുതിയ ഉപഭോക്താക്കൾ", "ಹೊಸ ಗ್ರಾಹಕರು", "కొత్త కస్టమర్లు"],
+  "REVIEWS": ["REVIEWS", "மதிப்புரைகள்", "समीक्षाएँ", "റിവ്യൂകൾ", "ವಿಮರ್ಶೆಗಳು", "సమీక్షలు"],
+  "WEBSITE": ["WEBSITE", "இணையதளம்", "वेबसाइट", "വെബ്സൈറ്റ്", "ವೆಬ್‌ಸೈಟ್", "వెబ్‌సైట్"],
+  "New enquiry": ["New enquiry", "புதிய விசாரணை", "नई पूछताछ", "പുതിയ അന്വേഷണം", "ಹೊಸ ವಿಚಾರಣೆ", "కొత్త విచారణ"],
+  "3 calls,": ["3 calls,", "3 அழைப்புகள்,", "3 कॉल,", "3 കോളുകൾ,", "3 ಕರೆಗಳು,", "3 కాల్స్,"],
+  "5 chats.": ["5 chats.", "5 உரையாடல்கள்.", "5 चैट।", "5 ചാറ്റുകൾ.", "5 ಚಾಟ್‌ಗಳು.", "5 చాట్‌లు."],
+  "ENQUIRIES": ["ENQUIRIES", "விசாரணைகள்", "पूछताछ", "അന്വേഷണങ്ങൾ", "ವಿಚಾರಣೆಗಳು", "విచారణలు"],
+  "Today’s sales": ["Today’s sales", "இன்றைய விற்பனை", "आज की बिक्री", "ഇന്നത്തെ വിൽപ്പന", "ಇಂದಿನ ಮಾರಾಟ", "ఈరోజు అమ్మకాలు"],
+  "collected.": ["collected.", "வசூலானது.", "वसूल हुए।", "ലഭിച്ചു.", "ಸಂಗ್ರಹವಾಗಿದೆ.", "వసూలైంది."],
+  "BILLS TODAY": ["BILLS TODAY", "இன்றைய பில்கள்", "आज के बिल", "ഇന്നത്തെ ബില്ലുകൾ", "ಇಂದಿನ ಬಿಲ್‌ಗಳು", "ఈరోజు బిల్లులు"],
+  "MY SHOP": ["MY SHOP", "என் கடை", "मेरी दुकान", "എന്റെ കട", "ನನ್ನ ಅಂಗಡಿ", "నా షాప్"],
+  "Order placed": ["Order placed", "ஆர்டர் செய்யப்பட்டது", "ऑर्डर हो गया", "ഓർഡർ ചെയ്തു", "ಆರ್ಡರ್ ಮಾಡಲಾಗಿದೆ", "ఆర్డర్ చేయబడింది"],
+  "Ready in": ["Ready in", "தயாராகும்", "तैयार होगा", "തയ്യാറാകും", "ಸಿದ್ಧವಾಗಲಿದೆ", "సిద్ధం అవుతుంది"],
+  "15 minutes.": ["15 minutes.", "15 நிமிடங்களில்.", "15 मिनट में।", "15 മിനിറ്റിൽ.", "15 ನಿಮಿಷಗಳಲ್ಲಿ.", "15 నిమిషాల్లో."],
+  "RATING": ["RATING", "மதிப்பீடு", "रेटिंग", "റേറ്റിംഗ്", "ರೇಟಿಂಗ್", "రేటింగ్"],
+  "STORE": ["STORE", "கடை", "स्टोर", "സ്റ്റോർ", "ಸ್ಟೋರ್", "స్టోర్"],
+  "This week": ["This week", "இந்த வாரம்", "इस हफ़्ते", "ഈ ആഴ്ച", "ಈ ವಾರ", "ఈ వారం"],
+  "Sales keep": ["Sales keep", "விற்பனை தொடர்ந்து", "बिक्री लगातार", "വിൽപ്പന തുടർച്ചയായി", "ಮಾರಾಟ ನಿರಂತರವಾಗಿ", "అమ్మకాలు నిరంతరం"],
+  "climbing.": ["climbing.", "உயர்கிறது.", "बढ़ रही है।", "ഉയരുന്നു.", "ಏರುತ್ತಿದೆ.", "పెరుగుతున్నాయి."],
   "Skip to content": ["Skip to content", "உள்ளடக்கத்திற்குச் செல்க", "सामग्री पर जाएँ", "ഉള്ളടക്കത്തിലേക്ക് പോകുക", "ವಿಷಯಕ್ಕೆ ತೆರಳಿ", "విషయానికి వెళ్లండి"],
   "Services": ["Services", "சேவைகள்", "सेवाएँ", "സേവനങ്ങൾ", "ಸೇವೆಗಳು", "సేవలు"],
   "Business systems": ["Business systems", "வணிக அமைப்புகள்", "व्यावसायिक प्रणालियाँ", "ബിസിനസ് സംവിധാനങ്ങൾ", "ವ್ಯವಹಾರ ವ್ಯವಸ್ಥೆಗಳು", "వ్యాపార వ్యవస్థలు"],
@@ -340,7 +405,107 @@ if (languagePicker && languageToggle && languageMenu) {
 }
 
 if (studioScene) {
+  studioScene.classList.add("is-first");
   window.requestAnimationFrame(() => studioScene.classList.add("is-active"));
+}
+
+/* Hero banners: the CW squares in the mock window's sidebar pick a banner (Workspace, Websites, Billing, Apps, Growth).
+   Each banner plays its own entry animation; they move on by themselves and wait while the visitor points at them. */
+const heroSlider = document.querySelector("[data-hero-slider]");
+if (heroSlider && studioScene) {
+  const SLIDE_MS = 6000;
+  const tabs = [...heroSlider.querySelectorAll(".hero-tab")];
+  const slides = [...heroSlider.querySelectorAll(".hero-slide")];
+  const labels = [...heroSlider.querySelectorAll(".slide-only")];
+  const phoneSlides = [...studioScene.querySelectorAll(".phone-slide")];
+  const phoneChart = studioScene.querySelector(".phone-chart");
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let current = -1;
+  let timer = null;
+  let paused = false;
+  heroSlider.style.setProperty("--slide-ms", `${SLIDE_MS}ms`);
+  heroSlider.classList.toggle("is-still", still);
+
+  const show = (index, byUser) => {
+    index = (index + slides.length) % slides.length;
+    if (index === current) return;
+    const previous = slides[current];
+    if (previous) {
+      studioScene.classList.remove("is-first");
+      previous.classList.remove("is-on");
+      previous.classList.add("is-out");
+      window.setTimeout(() => previous.classList.remove("is-out"), 400);
+    }
+    current = index;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("is-on", i === index);
+      slide.setAttribute("aria-hidden", String(i !== index));
+    });
+    tabs.forEach((tab, i) => {
+      tab.classList.remove("is-on");
+      tab.setAttribute("aria-selected", String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+    });
+    void tabs[index].offsetWidth;   // restart the square's fill
+    tabs[index].classList.add("is-on");
+    labels.forEach((label, i) => label.classList.toggle("is-on", i === index));
+    phoneSlides.forEach((slide, i) => slide.classList.toggle("is-on", i === index));
+    if (phoneChart && previous) {
+      phoneChart.classList.remove("is-bump");
+      void phoneChart.offsetWidth;
+      phoneChart.classList.add("is-bump");
+    }
+    if (byUser) tabs[index].focus({ preventScroll: true });
+    schedule();
+  };
+
+  const schedule = () => {
+    window.clearTimeout(timer);
+    if (still || paused || document.hidden) return;
+    timer = window.setTimeout(() => show(current + 1), SLIDE_MS);
+  };
+
+  const setPaused = (value) => {
+    paused = value;
+    heroSlider.classList.toggle("is-paused", value);
+    if (value) {
+      window.clearTimeout(timer);
+    } else {
+      // the square's fill animation is resumed by CSS; restart the full time so they stay in step
+      const tab = tabs[current];
+      tab.classList.remove("is-on");
+      void tab.offsetWidth;
+      tab.classList.add("is-on");
+      schedule();
+    }
+  };
+
+  tabs.forEach((tab, i) => tab.addEventListener("click", () => show(i, false)));
+  heroSlider.querySelector(".dashboard-sidebar").addEventListener("keydown", (event) => {
+    const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    show(current + step, true);
+  });
+  heroSlider.addEventListener("mouseenter", () => setPaused(true));
+  heroSlider.addEventListener("mouseleave", () => setPaused(false));
+  heroSlider.addEventListener("focusin", () => setPaused(true));
+  heroSlider.addEventListener("focusout", (event) => {
+    if (!heroSlider.contains(event.relatedTarget)) setPaused(false);
+  });
+  document.addEventListener("visibilitychange", schedule);
+
+  // swipe on phones
+  let touchX = null;
+  heroSlider.addEventListener("touchstart", (event) => { touchX = event.touches[0].clientX; }, { passive: true });
+  heroSlider.addEventListener("touchend", (event) => {
+    if (touchX === null) return;
+    const dx = event.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1), false);
+  });
+
+  show(0, false);
 }
 
 if (contactForm instanceof HTMLFormElement && contactFeedback) {
