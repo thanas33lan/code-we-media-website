@@ -3,11 +3,11 @@
 window.cwmPage = {
   titles: {
     en: "Billora — GST billing app for shops | CodeWeMedia",
-    ta: "Billora — உங்கள் கடைக்கான பில்லிங் செயலி | கோட் வீ மீடியா",
-    hi: "Billora — आपकी दुकान के लिए बिलिंग ऐप | कोड वी मीडिया",
-    ml: "Billora — നിങ്ങളുടെ കടയ്ക്കുള്ള ബില്ലിംഗ് ആപ്പ് | കോഡ് വീ മീഡിയ",
-    kn: "Billora — ನಿಮ್ಮ ಅಂಗಡಿಗೆ ಬಿಲ್ಲಿಂಗ್ ಆ್ಯಪ್ | ಕೋಡ್ ವೀ ಮೀಡಿಯಾ",
-    te: "Billora — మీ దుకాణానికి బిల్లింగ్ యాప్ | కోడ్ వీ మీడియా",
+    ta: "Billora — உங்கள் கடைக்கான பில்லிங் செயலி | CodeWeMedia",
+    hi: "Billora — आपकी दुकान के लिए बिलिंग ऐप | CodeWeMedia",
+    ml: "Billora — നിങ്ങളുടെ കടയ്ക്കുള്ള ബില്ലിംഗ് ആപ്പ് | CodeWeMedia",
+    kn: "Billora — ನಿಮ್ಮ ಅಂಗಡಿಗೆ ಬಿಲ್ಲಿಂಗ್ ಆ್ಯಪ್ | CodeWeMedia",
+    te: "Billora — మీ దుకాణానికి బిల్లింగ్ యాప్ | CodeWeMedia",
   },
   descriptions: {
     en: "Make GST and cash bills from your phone, share bills and receipts on WhatsApp, track customer dues, stock and purchases. Free Android app for shops.",
@@ -18,7 +18,7 @@ window.cwmPage = {
     te: "Billora దుకాణాల కోసం మొబైల్ బిల్లింగ్ యాప్: GST, నగదు బిల్లులు, అప్పు, బాకీలు, స్టాక్ హెచ్చరికలు, కస్టమర్లు, సరఫరాదారులు, WhatsApp బిల్ షేరింగ్. Android కోసం డౌన్‌లోడ్ చేయండి.",
   },
   translations: {
-    "by Code We Media": ["by Code We Media", "கோட் வீ மீடியா வழங்கும்", "कोड वी मीडिया द्वारा", "കോഡ് വീ മീഡിയയിൽ നിന്ന്", "ಕೋಡ್ ವೀ ಮೀಡಿಯಾ ಅವರಿಂದ", "కోడ్ వీ మీడియా నుండి"],
+    "by CodeWeMedia": ["by CodeWeMedia", "CodeWeMedia வழங்கும்", "CodeWeMedia द्वारा", "CodeWeMedia-യിൽ നിന്ന്", "CodeWeMedia ಅವರಿಂದ", "CodeWeMedia నుండి"],
     "Billing that keeps": ["Billing that keeps", "உங்கள் கடையின் வேகத்திற்கு", "बिलिंग जो चले", "നിങ്ങളുടെ കടയുടെ വേഗത്തിനൊപ്പം", "ನಿಮ್ಮ ಅಂಗಡಿಯ ವೇಗಕ್ಕೆ", "మీ దుకాణం వేగానికి"],
     "pace with your shop.": ["pace with your shop.", "ஈடுகொடுக்கும் பில்லிங்.", "आपकी दुकान के साथ।", "നീങ്ങുന്ന ബില്ലിംഗ്.", "ತಕ್ಕ ಬಿಲ್ಲಿಂಗ್.", "తగ్గ బిల్లింగ్."],
     "Make GST and cash bills in seconds, track who owes what, watch your stock, and send every bill straight to WhatsApp — all from your phone.": [
