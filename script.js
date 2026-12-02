@@ -102,7 +102,7 @@ const translations = {
   "Low-stock alerts before you run out": ["Low-stock alerts before you run out", "தீரும் முன்பே குறைந்த இருப்பு எச்சரிக்கை", "ख़त्म होने से पहले कम स्टॉक अलर्ट", "തീരുന്നതിന് മുമ്പേ സ്റ്റോക്ക് അലേർട്ട്", "ಮುಗಿಯುವ ಮೊದಲೇ ಕಡಿಮೆ ಸ್ಟಾಕ್ ಎಚ್ಚರಿಕೆ", "అయిపోకముందే తక్కువ స్టాక్ హెచ్చరిక"],
   "Trusted at the counter of": ["Trusted at the counter of", "நம்பிக்கையுடன் பயன்படுத்துவது", "भरोसे से इस्तेमाल करते हैं", "വിശ്വസിച്ച് ഉപയോഗിക്കുന്നത്", "ನಂಬಿಕೆಯಿಂದ ಬಳಸುತ್ತಿರುವವರು", "నమ్మకంగా వాడుతున్నది"],
   "Vendhan Auto Spares ↗": ["Vendhan Auto Spares ↗", "வேந்தன் ஆட்டோ ஸ்பேர்ஸ் ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗"],
-  "v1.3.2 · 4.8 MB · Free download": ["v1.3.2 · 4.8 MB · Free download", "v1.3.2 · 4.8 MB · இலவச பதிவிறக்கம்", "v1.3.2 · 4.8 MB · मुफ़्त डाउनलोड", "v1.3.2 · 4.8 MB · സൗജന്യ ഡൗൺലോഡ്", "v1.3.2 · 4.8 MB · ಉಚಿತ ಡೌನ್‌ಲೋಡ್", "v1.3.2 · 4.8 MB · ఉచిత డౌన్‌లోడ్"],
+  "4.8 MB · Free download": ["4.8 MB · Free download", "4.8 MB · இலவச பதிவிறக்கம்", "4.8 MB · मुफ़्त डाउनलोड", "4.8 MB · സൗജന്യ ഡൗൺലോഡ്", "4.8 MB · ಉಚಿತ ಡೌನ್‌ಲೋಡ್", "4.8 MB · ఉచిత డౌన్‌లోడ్"],
   "Explore Billora": ["Explore Billora", "Billora-வைப் பாருங்கள்", "Billora देखें", "Billora കാണൂ", "Billora ನೋಡಿ", "Billora చూడండి"],
   "Our approach": ["Our approach", "எங்கள் அணுகுமுறை", "हमारा तरीका", "ഞങ്ങളുടെ സമീപനം", "ನಮ್ಮ ವಿಧಾನ", "మా విధానం"],
   "Contact us": ["Contact us", "தொடர்புகொள்ளுங்கள்", "संपर्क करें", "ഞങ്ങളെ ബന്ധപ്പെടുക", "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ", "మమ్మల్ని సంప్రదించండి"],
