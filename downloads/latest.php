@@ -1,6 +1,6 @@
 <?php
 /**
- * The newest Billora app in this folder (Billora-1.8.1.apk, Billora-1.9.0.apk, …): /downloads/billora.apk lands here
+ * The newest Billora app in this folder (Billora-1.8.1.apk, Billora-1.9.0.apk, …): /downloads/billora (and old /downloads/billora.apk links) land here
  * (.htaccess) and is sent on to that file, so the phone saves it with the app name and version.
  * ?info=1 answers {"version": "1.8.1", "file": "…", "size": …} for pages that show the current version.
  */
