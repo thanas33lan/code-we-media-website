@@ -15,6 +15,18 @@ const languageIndexes = { en: 0, ta: 1, hi: 2, ml: 3, kn: 4, te: 5 };
 const languageCodes = { en: "EN", ta: "TA", hi: "HI", ml: "ML", kn: "KN", te: "TE" };
 
 const translations = {
+  "Our work": ["Our work", "எங்கள் பணிகள்", "हमारा काम", "ഞങ്ങളുടെ പ്രവൃത്തികൾ", "ನಮ್ಮ ಕೆಲಸ", "మా పని"],
+  "Software that runs real shops every day.": ["Software that runs real shops every day.", "தினமும் உண்மையான கடைகளை இயக்கும் மென்பொருள்.", "ऐसा सॉफ़्टवेयर जो हर दिन असली दुकानें चलाता है।", "എല്ലാ ദിവസവും യഥാർത്ഥ കടകൾ നടത്തുന്ന സോഫ്റ്റ്‌വെയർ.", "ಪ್ರತಿದಿನ ನಿಜವಾದ ಅಂಗಡಿಗಳನ್ನು ನಡೆಸುವ ಸಾಫ್ಟ್‌ವೇರ್.", "ప్రతిరోజూ నిజమైన దుకాణాలను నడిపే సాఫ్ట్‌వేర్."],
+  "A few things we have built and keep improving with the people who use them.": ["A few things we have built and keep improving with the people who use them.", "நாங்கள் உருவாக்கி, பயன்படுத்துபவர்களுடன் சேர்ந்து தொடர்ந்து மேம்படுத்தும் சில பணிகள்.", "कुछ चीज़ें जो हमने बनाई हैं और उन्हें इस्तेमाल करने वालों के साथ लगातार बेहतर बनाते हैं।", "ഞങ്ങൾ നിർമ്മിച്ച്, ഉപയോഗിക്കുന്നവരോടൊപ്പം തുടർന്നും മെച്ചപ്പെടുത്തുന്ന ചിലത്.", "ನಾವು ನಿರ್ಮಿಸಿ, ಬಳಸುವವರೊಂದಿಗೆ ನಿರಂತರವಾಗಿ ಸುಧಾರಿಸುತ್ತಿರುವ ಕೆಲವು ಕೆಲಸಗಳು.", "మేము నిర్మించి, వాడేవారితో కలిసి నిరంతరం మెరుగుపరుస్తున్న కొన్ని పనులు."],
+  "Billora billing app": ["Billora billing app", "Billora பில்லிங் செயலி", "Billora बिलिंग ऐप", "Billora ബില്ലിംഗ് ആപ്പ്", "Billora ಬಿಲ್ಲಿಂಗ್ ಆ್ಯಪ್", "Billora బిల్లింగ్ యాప్"],
+  "Our own product: GST and cash bills on the web and on Android, stock, customer dues and GST reports. Shops sign up and start a free trial themselves.": ["Our own product: GST and cash bills on the web and on Android, stock, customer dues and GST reports. Shops sign up and start a free trial themselves.", "எங்கள் சொந்த தயாரிப்பு: இணையத்திலும் Android-இலும் GST மற்றும் ரொக்க பில்கள், இருப்பு, வாடிக்கையாளர் நிலுவை, GST அறிக்கைகள். கடைகள் தாங்களே பதிவு செய்து இலவச சோதனையைத் தொடங்கலாம்.", "हमारा अपना प्रोडक्ट: वेब और Android पर GST और नकद बिल, स्टॉक, ग्राहकों का बकाया और GST रिपोर्ट। दुकानें खुद साइन अप करके फ्री ट्रायल शुरू करती हैं।", "ഞങ്ങളുടെ സ്വന്തം ഉൽപ്പന്നം: വെബിലും Android-ലും GST, ക്യാഷ് ബില്ലുകൾ, സ്റ്റോക്ക്, ഉപഭോക്തൃ കുടിശ്ശിക, GST റിപ്പോർട്ടുകൾ. കടകൾ സ്വയം സൈൻ അപ്പ് ചെയ്ത് സൗജന്യ ട്രയൽ തുടങ്ങാം.", "ನಮ್ಮದೇ ಉತ್ಪನ್ನ: ವೆಬ್ ಮತ್ತು Android ನಲ್ಲಿ GST ಮತ್ತು ನಗದು ಬಿಲ್‌ಗಳು, ಸ್ಟಾಕ್, ಗ್ರಾಹಕರ ಬಾಕಿ ಮತ್ತು GST ವರದಿಗಳು. ಅಂಗಡಿಗಳು ತಾವೇ ಸೈನ್ ಅಪ್ ಮಾಡಿ ಉಚಿತ ಟ್ರಯಲ್ ಆರಂಭಿಸಬಹುದು.", "మా స్వంత ఉత్పత్తి: వెబ్ మరియు Androidలో GST, నగదు బిల్లులు, స్టాక్, కస్టమర్ బకాయిలు, GST నివేదికలు. దుకాణాలు స్వయంగా సైన్ అప్ చేసి ఉచిత ట్రయల్ ప్రారంభిస్తాయి."],
+  "See Billora →": ["See Billora →", "Billora-வைப் பாருங்கள் →", "Billora देखें →", "Billora കാണുക →", "Billora ನೋಡಿ →", "Billora చూడండి →"],
+  "Spare-parts shop system": ["Spare-parts shop system", "உதிரிபாகக் கடை அமைப்பு", "स्पेयर-पार्ट्स दुकान सिस्टम", "സ്പെയർ പാർട്സ് കട സംവിധാനം", "ಬಿಡಿಭಾಗಗಳ ಅಂಗಡಿ ವ್ಯವಸ್ಥೆ", "స్పేర్ పార్ట్స్ దుకాణ వ్యవస్థ"],
+  "Billing, stock, customer dues, service reminders and supplier orders for an auto spare-parts shop, on the counter computer and the owner’s phone.": ["Billing, stock, customer dues, service reminders and supplier orders for an auto spare-parts shop, on the counter computer and the owner’s phone.", "ஒரு வாகன உதிரிபாகக் கடைக்கான பில்லிங், இருப்பு, வாடிக்கையாளர் நிலுவை, சர்வீஸ் நினைவூட்டல்கள், சப்ளையர் ஆர்டர்கள் — கவுண்டர் கணினியிலும் உரிமையாளரின் போனிலும்.", "एक ऑटो स्पेयर-पार्ट्स दुकान के लिए बिलिंग, स्टॉक, ग्राहक बकाया, सर्विस रिमाइंडर और सप्लायर ऑर्डर — काउंटर कंप्यूटर और मालिक के फ़ोन पर।", "ഒരു ഓട്ടോ സ്പെയർ പാർട്സ് കടയ്ക്കുള്ള ബില്ലിംഗ്, സ്റ്റോക്ക്, ഉപഭോക്തൃ കുടിശ്ശിക, സർവീസ് ഓർമ്മപ്പെടുത്തലുകൾ, സപ്ലയർ ഓർഡറുകൾ — കൗണ്ടർ കമ്പ്യൂട്ടറിലും ഉടമയുടെ ഫോണിലും.", "ಆಟೋ ಬಿಡಿಭಾಗಗಳ ಅಂಗಡಿಗಾಗಿ ಬಿಲ್ಲಿಂಗ್, ಸ್ಟಾಕ್, ಗ್ರಾಹಕರ ಬಾಕಿ, ಸರ್ವೀಸ್ ಜ್ಞಾಪನೆಗಳು ಮತ್ತು ಸರಬರಾಜುದಾರರ ಆರ್ಡರ್‌ಗಳು — ಕೌಂಟರ್ ಕಂಪ್ಯೂಟರ್ ಮತ್ತು ಮಾಲೀಕರ ಫೋನ್‌ನಲ್ಲಿ.", "ఒక ఆటో స్పేర్ పార్ట్స్ దుకాణం కోసం బిల్లింగ్, స్టాక్, కస్టమర్ బకాయిలు, సర్వీస్ రిమైండర్లు, సప్లయర్ ఆర్డర్లు — కౌంటర్ కంప్యూటర్‌లో మరియు యజమాని ఫోన్‌లో."],
+  "Morning brief on the phone": ["Morning brief on the phone", "போனில் காலைச் சுருக்கம்", "फ़ोन पर सुबह का सारांश", "ഫോണിൽ പ്രഭാത സംഗ്രഹം", "ಫೋನ್‌ನಲ್ಲಿ ಬೆಳಗಿನ ಸಾರಾಂಶ", "ఫోన్‌లో ఉదయపు సారాంశం"],
+  "Every morning the owner gets one notification: cheques, payments and dues to collect that day, built into the Android app.": ["Every morning the owner gets one notification: cheques, payments and dues to collect that day, built into the Android app.", "ஒவ்வொரு காலையும் உரிமையாளருக்கு ஒரு அறிவிப்பு: அன்று வசூலிக்க வேண்டிய காசோலைகள், கட்டணங்கள், நிலுவைகள் — Android செயலியில் உள்ளமைந்தது.", "हर सुबह मालिक को एक सूचना मिलती है: उस दिन के चेक, भुगतान और वसूलने वाला बकाया — Android ऐप में ही।", "എല്ലാ ദിവസവും രാവിലെ ഉടമയ്ക്ക് ഒരു അറിയിപ്പ്: അന്നത്തെ ചെക്കുകൾ, പേയ്മെന്റുകൾ, പിരിക്കേണ്ട കുടിശ്ശിക — Android ആപ്പിൽ തന്നെ.", "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮಾಲೀಕರಿಗೆ ಒಂದು ಅಧಿಸೂಚನೆ: ಆ ದಿನದ ಚೆಕ್‌ಗಳು, ಪಾವತಿಗಳು ಮತ್ತು ವಸೂಲಿ ಮಾಡಬೇಕಾದ ಬಾಕಿ — Android ಆ್ಯಪ್‌ನಲ್ಲೇ.", "ప్రతి ఉదయం యజమానికి ఒక నోటిఫికేషన్: ఆ రోజు చెక్కులు, చెల్లింపులు, వసూలు చేయాల్సిన బకాయిలు — Android యాప్‌లోనే."],
+  "Help": ["Help", "உதவி", "सहायता", "സഹായം", "ಸಹಾಯ", "సహాయం"],
+  "Help articles": ["Help articles", "உதவிக் கட்டுரைகள்", "सहायता लेख", "സഹായ ലേഖനങ്ങൾ", "ಸಹಾಯ ಲೇಖನಗಳು", "సహాయ వ్యాసాలు"],
   "What we build": ["What we build", "நாங்கள் உருவாக்குபவை", "हम क्या बनाते हैं", "ഞങ്ങൾ നിർമ്മിക്കുന്നത്", "ನಾವು ನಿರ್ಮಿಸುವುದು", "మేము రూపొందించేవి"],
   "Workspace": ["Workspace", "பணியிடம்", "कार्यक्षेत्र", "പ്രവർത്തനയിടം", "ಕಾರ್ಯಕ್ಷೇತ್ರ", "కార్యక్షేత్రం"],
   "Websites": ["Websites", "இணையதளங்கள்", "वेबसाइटें", "വെബ്സൈറ്റുകൾ", "ವೆಬ್‌ಸೈಟ್‌ಗಳು", "వెబ్‌సైట్‌లు"],
@@ -523,6 +535,12 @@ if (contactForm instanceof HTMLFormElement && contactFeedback) {
       `${translations["Interested in"][languageIndex]}: ${formData.get("interest")}`,
       `${translations["Project details"][languageIndex]}: ${formData.get("message")}`,
     ].join("\n");
+    // keep a copy on the server (saved + emailed) even if WhatsApp is never sent; never blocks the WhatsApp step
+    try {
+      const copy = new FormData(contactForm);
+      copy.set("lang", document.documentElement.lang);
+      fetch("contact.php", { method: "POST", body: copy, keepalive: true }).catch(() => {});
+    } catch (e) {}
     const whatsappUrl = new URL("https://wa.me/919943734726");
     whatsappUrl.searchParams.set("text", message);
 

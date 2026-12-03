@@ -3964,3 +3964,10 @@ html:lang(te) * {
   .hero-slide.is-out { display: none; }
   .dashboard-title span { clip-path: none !important; }
 }
+
+/* Our work (same cards as Our approach) */
+.work-section .approach-step p { max-width: 340px; }
+.work-section .work-link { grid-column: 3; margin-top: 6px; font-size: 12px; font-weight: 700; color: #0061c3; text-decoration: none; }
+.work-section .work-link:hover { text-decoration: underline; }
+/* contact form: field only bots fill in */
+.hp-field { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; opacity: 0; }
