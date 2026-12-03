@@ -15,6 +15,13 @@ const languageIndexes = { en: 0, ta: 1, hi: 2, ml: 3, kn: 4, te: 5 };
 const languageCodes = { en: "EN", ta: "TA", hi: "HI", ml: "ML", kn: "KN", te: "TE" };
 
 const translations = {
+  "Type the letters you see": ["Type the letters you see", "படத்தில் உள்ள எழுத்துகளைத் தட்டச்சு செய்யுங்கள்", "चित्र में दिख रहे अक्षर लिखें", "ചിത്രത്തിലെ അക്ഷരങ്ങൾ ടൈപ്പ് ചെയ്യുക", "ಚಿತ್ರದಲ್ಲಿನ ಅಕ್ಷರಗಳನ್ನು ಟೈಪ್ ಮಾಡಿ", "చిత్రంలోని అక్షరాలను టైప్ చేయండి"],
+  "Letters": ["Letters", "எழுத்துகள்", "अक्षर", "അക്ഷരങ്ങൾ", "ಅಕ್ಷರಗಳು", "అక్షరాలు"],
+  "New picture": ["New picture", "புதிய படம்", "नया चित्र", "പുതിയ ചിത്രം", "ಹೊಸ ಚಿತ್ರ", "కొత్త చిత్రం"],
+  "Letters to type": ["Letters to type", "தட்டச்சு செய்ய வேண்டிய எழுத்துகள்", "लिखने वाले अक्षर", "ടൈപ്പ് ചെയ്യേണ്ട അക്ഷരങ്ങൾ", "ಟೈಪ್ ಮಾಡಬೇಕಾದ ಅಕ್ಷರಗಳು", "టైప్ చేయాల్సిన అక్షరాలు"],
+  "Checking…": ["Checking…", "சரிபார்க்கிறது…", "जाँच हो रही है…", "പരിശോധിക്കുന്നു…", "ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…", "తనిఖీ చేస్తోంది…"],
+  "The letters did not match. Please type the letters in the new picture.": ["The letters did not match. Please type the letters in the new picture.", "எழுத்துகள் பொருந்தவில்லை. புதிய படத்தில் உள்ள எழுத்துகளைத் தட்டச்சு செய்யுங்கள்.", "अक्षर मेल नहीं खाए। कृपया नए चित्र के अक्षर लिखें।", "അക്ഷരങ്ങൾ ശരിയായില്ല. പുതിയ ചിത്രത്തിലെ അക്ഷരങ്ങൾ ടൈപ്പ് ചെയ്യുക.", "ಅಕ್ಷರಗಳು ಹೊಂದಿಕೆಯಾಗಲಿಲ್ಲ. ಹೊಸ ಚಿತ್ರದಲ್ಲಿನ ಅಕ್ಷರಗಳನ್ನು ಟೈಪ್ ಮಾಡಿ.", "అక్షరాలు సరిపోలలేదు. కొత్త చిత్రంలోని అక్షరాలను టైప్ చేయండి."],
+  "Could not send. Please try again, or call 099437 34726.": ["Could not send. Please try again, or call 099437 34726.", "அனுப்ப முடியவில்லை. மீண்டும் முயற்சிக்கவும் அல்லது 099437 34726 என்ற எண்ணை அழைக்கவும்.", "भेजा नहीं जा सका। फिर से कोशिश करें या 099437 34726 पर कॉल करें।", "അയയ്ക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ 099437 34726 എന്ന നമ്പറിൽ വിളിക്കുക.", "ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ 099437 34726 ಗೆ ಕರೆ ಮಾಡಿ.", "పంపలేకపోయాం. మళ్లీ ప్రయత్నించండి లేదా 099437 34726కి కాల్ చేయండి."],
   "Our work": ["Our work", "எங்கள் பணிகள்", "हमारा काम", "ഞങ്ങളുടെ പ്രവൃത്തികൾ", "ನಮ್ಮ ಕೆಲಸ", "మా పని"],
   "Software that runs real shops every day.": ["Software that runs real shops every day.", "தினமும் உண்மையான கடைகளை இயக்கும் மென்பொருள்.", "ऐसा सॉफ़्टवेयर जो हर दिन असली दुकानें चलाता है।", "എല്ലാ ദിവസവും യഥാർത്ഥ കടകൾ നടത്തുന്ന സോഫ്റ്റ്‌വെയർ.", "ಪ್ರತಿದಿನ ನಿಜವಾದ ಅಂಗಡಿಗಳನ್ನು ನಡೆಸುವ ಸಾಫ್ಟ್‌ವೇರ್.", "ప్రతిరోజూ నిజమైన దుకాణాలను నడిపే సాఫ్ట్‌వేర్."],
   "A few things we have built and keep improving with the people who use them.": ["A few things we have built and keep improving with the people who use them.", "நாங்கள் உருவாக்கி, பயன்படுத்துபவர்களுடன் சேர்ந்து தொடர்ந்து மேம்படுத்தும் சில பணிகள்.", "कुछ चीज़ें जो हमने बनाई हैं और उन्हें इस्तेमाल करने वालों के साथ लगातार बेहतर बनाते हैं।", "ഞങ്ങൾ നിർമ്മിച്ച്, ഉപയോഗിക്കുന്നവരോടൊപ്പം തുടർന്നും മെച്ചപ്പെടുത്തുന്ന ചിലത്.", "ನಾವು ನಿರ್ಮಿಸಿ, ಬಳಸುವವರೊಂದಿಗೆ ನಿರಂತರವಾಗಿ ಸುಧಾರಿಸುತ್ತಿರುವ ಕೆಲವು ಕೆಲಸಗಳು.", "మేము నిర్మించి, వాడేవారితో కలిసి నిరంతరం మెరుగుపరుస్తున్న కొన్ని పనులు."],
@@ -523,8 +530,30 @@ if (heroSlider && studioScene) {
 }
 
 if (contactForm instanceof HTMLFormElement && contactFeedback) {
-  contactForm.addEventListener("submit", (event) => {
+  // picture captcha: loaded when the form comes into view; every try needs a new picture
+  const captchaImg = document.querySelector("#captcha-img");
+  const captchaToken = document.querySelector("#captcha-token");
+  const captchaInput = document.querySelector("#captcha-input");
+  const say = (text) => translations[text]?.[languageIndexes[document.documentElement.lang]] ?? text;
+  const loadCaptcha = async () => {
+    try {
+      const c = await (await fetch("captcha.php", { cache: "no-store" })).json();
+      captchaImg.src = c.image;
+      captchaToken.value = c.token;
+      captchaInput.value = "";
+    } catch (e) {}
+  };
+  if ("IntersectionObserver" in window) {
+    const seen = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { seen.disconnect(); loadCaptcha(); }
+    });
+    seen.observe(contactForm);
+  } else loadCaptcha();
+  document.querySelector("#captcha-new")?.addEventListener("click", loadCaptcha);
+
+  contactForm.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (!captchaToken.value) await loadCaptcha();
 
     const formData = new FormData(contactForm);
     const languageIndex = languageIndexes[document.documentElement.lang];
@@ -535,18 +564,36 @@ if (contactForm instanceof HTMLFormElement && contactFeedback) {
       `${translations["Interested in"][languageIndex]}: ${formData.get("interest")}`,
       `${translations["Project details"][languageIndex]}: ${formData.get("message")}`,
     ].join("\n");
-    // keep a copy on the server (saved + emailed) even if WhatsApp is never sent; never blocks the WhatsApp step
-    try {
-      const copy = new FormData(contactForm);
-      copy.set("lang", document.documentElement.lang);
-      fetch("contact.php", { method: "POST", body: copy, keepalive: true }).catch(() => {});
-    } catch (e) {}
     const whatsappUrl = new URL("https://wa.me/919943734726");
     whatsappUrl.searchParams.set("text", message);
 
-    window.open(whatsappUrl.toString(), "_blank", "noopener,noreferrer");
-    contactFeedback.textContent =
-      translations["A WhatsApp draft is ready to review and send. If it didn’t open, call 099437 34726."][languageIndex];
+    // open the tab now (a tab opened after waiting for the server is blocked), fill it once the server says ok
+    const tab = window.open("about:blank", "_blank");
+    const button = contactForm.querySelector('button[type="submit"]');
+    button.disabled = true;
+    contactFeedback.textContent = say("Checking…");
+    let answer = {};
+    try {
+      formData.set("lang", document.documentElement.lang);
+      answer = await (await fetch("contact.php", { method: "POST", body: formData })).json();
+    } catch (e) {
+      answer = { ok: false };
+    }
+    button.disabled = false;
+
+    if (!answer.ok) {
+      if (tab) tab.close();
+      contactFeedback.textContent = answer.error === "captcha"
+        ? say("The letters did not match. Please type the letters in the new picture.")
+        : say("Could not send. Please try again, or call 099437 34726.");
+      loadCaptcha();
+      return;
+    }
+    if (tab) { tab.opener = null; tab.location.href = whatsappUrl.toString(); }
+    else window.location.href = whatsappUrl.toString();
+    contactFeedback.textContent = say("A WhatsApp draft is ready to review and send. If it didn’t open, call 099437 34726.");
+    contactForm.reset();
+    loadCaptcha();
   });
 }
 

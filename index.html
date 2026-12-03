@@ -64,9 +64,9 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261203i" />
+    <link rel="stylesheet" href="styles.css?v=20261203j" />
     <link rel="stylesheet" href="billora/billora.css" />
-    <script src="script.js?v=20261203i" defer></script>
+    <script src="script.js?v=20261203j" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -771,6 +771,15 @@
                 Tell us a little more
                 <textarea name="message" rows="4" placeholder="What are you looking to build?" required></textarea>
               </label>
+            </div>
+            <div class="captcha-row">
+              <img class="captcha-img" id="captcha-img" alt="Letters to type" width="190" height="64" />
+              <button class="captcha-new" type="button" id="captcha-new" aria-label="New picture">↻</button>
+              <label class="captcha-label">
+                Type the letters you see
+                <input type="text" name="captcha" id="captcha-input" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="8" placeholder="Letters" required />
+              </label>
+              <input type="hidden" name="captcha_token" id="captcha-token" />
             </div>
             <input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <button class="button button-form" type="submit">

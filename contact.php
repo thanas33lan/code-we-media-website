@@ -1,6 +1,7 @@
 <?php
 /**
  * Contact form (index.html #contact-form): keeps every enquiry even when the visitor never presses Send in WhatsApp.
+ *   - needs the picture captcha (captcha.php / inc/captcha.php); the page opens WhatsApp only after this says ok
  *   - saved to ~/codewemedia-data/leads.csv (outside public_html, not in git)
  *   - emailed when ~/codewemedia-data/contact.ini has   to = you@example.com
  * The page still opens WhatsApp with the same message (script.js). Answers JSON {ok}.
@@ -10,13 +11,14 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { http_response_code(405); exit('{"ok":false}'); }
 
-$data = dirname(__DIR__, 3) . '/codewemedia-data';   // /home/<user>/codewemedia-data
-if (!is_dir($data)) @mkdir($data, 0700, true);
+require __DIR__ . '/inc/captcha.php';
+$data = cwm_data_dir();   // /home/<user>/codewemedia-data
 $ip = substr((string) ($_SERVER['REMOTE_ADDR'] ?? ''), 0, 45);
 $clean = fn(string $k, int $max) => mb_substr(trim(preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', '', (string) ($_POST[$k] ?? ''))), 0, $max);
 
-// bots: a hidden field people never fill, and at most 5 enquiries an hour from one address
+// bots: a hidden field people never fill, a picture captcha, and at most 5 accepted enquiries an hour from one address
 if ($clean('website', 100) !== '') exit('{"ok":true}');
+if (!captcha_check($clean('captcha_token', 200), $clean('captcha', 20))) { http_response_code(422); exit('{"ok":false,"error":"captcha"}'); }
 $rate = $data . '/rate.json';
 $hits = is_file($rate) ? (json_decode((string) file_get_contents($rate), true) ?: []) : [];
 $now = time();
@@ -25,6 +27,7 @@ $key = hash('sha256', $ip);
 if (count($hits[$key] ?? []) >= 5) { http_response_code(429); exit('{"ok":false}'); }
 $hits[$key][] = $now;
 @file_put_contents($rate, json_encode($hits), LOCK_EX);
+
 
 $f = ['name' => $clean('name', 100), 'phone' => $clean('phone', 30), 'interest' => $clean('interest', 100), 'message' => $clean('message', 2000), 'lang' => $clean('lang', 5)];
 if ($f['name'] === '' || $f['phone'] === '' || $f['message'] === '') { http_response_code(422); exit('{"ok":false}'); }
