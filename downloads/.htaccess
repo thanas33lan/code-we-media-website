@@ -1,9 +1,17 @@
+# The ONE download place of the Billora Android app.
+#   https://codewemedia.com/downloads/billora.apk  → always the newest Billora-x.y.z.apk in this folder (latest.php)
+# New version: upload Billora-x.y.z.apk here (not in git) and delete the older one. Every site and page links to billora.apk.
 AddType application/vnd.android.package-archive .apk
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^billora\.apk$ latest.php [L]
+  RewriteRule ^latest$ latest.php [L]
+</IfModule>
 <IfModule mod_headers.c>
   <FilesMatch "\.apk$">
-    Header set Content-Disposition "attachment; filename=Billora.apk"
-    Header set Cache-Control "no-cache"
+    Header set Content-Disposition "attachment"
+    Header set Cache-Control "public, max-age=31536000, immutable"
     Header set X-Content-Type-Options "nosniff"
   </FilesMatch>
 </IfModule>
-Options -Indexes

@@ -1,0 +1,4 @@
+
+# Android app builds live only on the server (codewemedia.com/downloads/Billora-x.y.z.apk), never in git:
+# a deploy must never bring an old version back
+/downloads/*.apk
