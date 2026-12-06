@@ -1,0 +1,10 @@
+• My profile: add or change your own photo in Settings (camera or gallery) — a new one replaces the old
+• Barcode scan: scan a product's barcode to add it to a bill, or to find it in Stock
+• Barcode labels: products without a maker's barcode get one from their own number; print labels on a Bluetooth printer
+• Bluetooth printer: print the bill receipt on a 58 / 80 mm printer, with a UPI QR when money is due
+• Collect by UPI: show a QR for what is due on a bill, or open GPay / PhonePe; mark it received in one tap
+• Low-stock alert: a notification when a product falls to its alert level
+• Evening closing summary: today's sales, cash / UPI collected, expenses and dues every evening
+• Long-press the Billora icon: GST bill, cash bill, scan a supplier's bill, stock
+• Home-screen widget: today's sales and dues
+• Expenses: add a photo of the receipt
