@@ -618,7 +618,7 @@ if ("IntersectionObserver" in window && !reduceMotion) {
 }
 
 // Reviews: approved reviews from the Billora app (vendhan testimonials.php); the section stays hidden until there are some.
-// Each review once, standing still: the shop's logo (else the first letter), name, shop · town, the words, the stars.
+// Each review once, standing still: the writer's photo, else the shop's logo, else the first letter; name, shop · town, the words, the stars.
 // More than 3 → one row that ‹ › move one review left / right.
 (() => {
   const track = document.querySelector('[data-reviews]');
@@ -629,7 +629,8 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   fetch(track.dataset.reviews).then(r => r.json()).then(j => {
     const list = (j && j.reviews) || [];
     if (!list.length) return;
-    const pic = (r, n) => /^https:\/\//.test(r.logo || '') ? `<span class="cw-rv-av logo"><img src="${esc(r.logo)}" alt="${esc(r.shop || n)}" loading="lazy"></span>`
+    const pic = (r, n) => /^https:\/\//.test(r.photo || '') ? `<span class="cw-rv-av photo"><img src="${esc(r.photo)}" alt="${esc(n)}" loading="lazy"></span>`
+      : /^https:\/\//.test(r.logo || '') ? `<span class="cw-rv-av logo"><img src="${esc(r.logo)}" alt="${esc(r.shop || n)}" loading="lazy"></span>`
       : `<span class="cw-rv-av" style="background:linear-gradient(135deg,hsl(${hue(n)} 75% 55%),hsl(${(hue(n) + 40) % 360} 70% 42%))">${esc(n.trim().charAt(0).toUpperCase())}</span>`;
     const card = r => { const n = r.name || 'Billora user';
       return `<figure class="cw-rv">${pic(r, n)}<b>${esc(n)}</b><small>${esc([r.shop, r.city].filter(Boolean).join(' · '))}</small>

@@ -1,0 +1,5 @@
+• App lock: Billora opens with your fingerprint or a 4-digit PIN — your photo and "Welcome" on the lock screen
+• Your photo: add it in Settings → Users on the website; it shows on the lock screen and on your reviews
+• Update inside the app: Update now downloads the new version and installs it — no browser, no Downloads folder
+• A red dot on Check for update when a new version is ready
+• Notifications list: app updates show an update sign, other messages a message sign
