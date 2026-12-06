@@ -617,21 +617,50 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   revealElements.forEach((element) => element.classList.add("is-visible"));
 }
 
-// Reviews strip: approved reviews from the Billora app (vendhan testimonials.php); the section stays hidden until there are some
+// Reviews strip: approved reviews from the Billora app (vendhan testimonials.php); the section stays hidden until there are some.
+// Each review: a round picture (first letter), name, shop · town, the words, the stars. Moves right to left by itself
+// (pauses under the mouse / finger); ‹ › step one review.
 (() => {
   const track = document.querySelector('[data-reviews]');
   if (!track) return;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const hue = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 210);
+  const star = on => `<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
   fetch(track.dataset.reviews).then(r => r.json()).then(j => {
     const list = (j && j.reviews) || [];
     if (!list.length) return;
-    const card = r => `<figure class="cw-rv"><div class="cw-rv-stars" aria-label="${r.rating} of 5">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
-      <p>${esc(r.comment)}</p><b>${esc(r.name || 'Billora user')}</b><small>${esc([r.shop, r.city].filter(Boolean).join(' · '))}</small></figure>`;
+    const card = r => { const n = r.name || 'Billora user', h = hue(n);
+      return `<figure class="cw-rv"><span class="cw-rv-av" style="background:linear-gradient(135deg,hsl(${h} 75% 55%),hsl(${(h + 40) % 360} 70% 42%))">${esc(n.trim().charAt(0).toUpperCase())}</span>
+        <b>${esc(n)}</b><small>${esc([r.shop, r.city].filter(Boolean).join(' · '))}</small>
+        <p><span class="cw-rv-q" aria-hidden="true">❝</span> ${esc(r.comment)}</p>
+        <div class="cw-rv-stars" aria-label="${r.rating} of 5">${star(1).repeat(r.rating)}${star(0).repeat(5 - r.rating)}</div></figure>`; };
     let set = list.map(card).join('');
-    while (list.length && set.length < 4000 && list.length < 4) set += set;   // enough cards to fill the strip
+    while ((set.match(/<figure/g) || []).length < 6) set += set;   // enough cards to fill the strip
     const row = track.querySelector('.cw-rv-row');
     row.innerHTML = set + set;   // twice: the strip loops without a jump
-    row.style.setProperty('--rv-time', Math.max(30, list.length * 9) + 's');
-    track.closest('section').hidden = false;
+    const sec = track.closest('section');
+    sec.hidden = false;
+    const half = () => row.scrollWidth / 2, step = () => (row.firstElementChild ? row.firstElementChild.offsetWidth : 300) + 24;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let pos = 0, hold = 0, over = false;
+    const wrap = () => { const h = half(); if (h > 0) { while (pos >= h) pos -= h; while (pos < 0) pos += h; } };
+    const tick = () => {
+      if (!still && !over && Date.now() > hold) { pos += 0.45; wrap(); track.scrollLeft = pos; }
+      requestAnimationFrame(tick);
+    };
+    const jump = dir => {
+      hold = Date.now() + 1800; pos = track.scrollLeft;
+      if (dir < 0 && pos < step()) { pos += half(); track.scrollLeft = pos; }
+      if (dir > 0 && pos + step() >= half() * 2 - track.clientWidth) { pos -= half(); track.scrollLeft = pos; }
+      track.scrollTo({ left: pos + dir * step(), behavior: 'smooth' });
+      setTimeout(() => { pos = track.scrollLeft; wrap(); }, 700);
+    };
+    sec.querySelector('.cw-rv-prev').onclick = () => jump(-1);
+    sec.querySelector('.cw-rv-next').onclick = () => jump(1);
+    track.addEventListener('mouseenter', () => { over = true; });
+    track.addEventListener('mouseleave', () => { over = false; pos = track.scrollLeft; });
+    track.addEventListener('touchstart', () => { hold = Date.now() + 1e9; }, { passive: true });
+    track.addEventListener('touchend', () => { setTimeout(() => { pos = track.scrollLeft; wrap(); hold = Date.now() + 1500; }, 400); }, { passive: true });
+    requestAnimationFrame(tick);
   }).catch(() => {});
 })();
