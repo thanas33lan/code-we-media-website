@@ -121,7 +121,6 @@ const translations = {
   "Low-stock alerts before you run out": ["Low-stock alerts before you run out", "தீரும் முன்பே குறைந்த இருப்பு எச்சரிக்கை", "ख़त्म होने से पहले कम स्टॉक अलर्ट", "തീരുന്നതിന് മുമ്പേ സ്റ്റോക്ക് അലേർട്ട്", "ಮುಗಿಯುವ ಮೊದಲೇ ಕಡಿಮೆ ಸ್ಟಾಕ್ ಎಚ್ಚರಿಕೆ", "అయిపోకముందే తక్కువ స్టాక్ హెచ్చరిక"],
   "Trusted at the counter of": ["Trusted at the counter of", "நம்பிக்கையுடன் பயன்படுத்துவது", "भरोसे से इस्तेमाल करते हैं", "വിശ്വസിച്ച് ഉപയോഗിക്കുന്നത്", "ನಂಬಿಕೆಯಿಂದ ಬಳಸುತ್ತಿರುವವರು", "నమ్మకంగా వాడుతున్నది"],
   "Vendhan Auto Spares ↗": ["Vendhan Auto Spares ↗", "வேந்தன் ஆட்டோ ஸ்பேர்ஸ் ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗", "Vendhan Auto Spares ↗"],
-  "4.8 MB · Free download": ["4.8 MB · Free download", "4.8 MB · இலவச பதிவிறக்கம்", "4.8 MB · मुफ़्त डाउनलोड", "4.8 MB · സൗജന്യ ഡൗൺലോഡ്", "4.8 MB · ಉಚಿತ ಡೌನ್‌ಲೋಡ್", "4.8 MB · ఉచిత డౌన్‌లోడ్"],
   "Start free — 14 days": ["Start free — 14 days", "இலவசமாகத் தொடங்குங்கள் — 14 நாள்", "मुफ़्त शुरू करें — 14 दिन", "സൗജന്യമായി തുടങ്ങൂ — 14 ദിവസം", "ಉಚಿತವಾಗಿ ಪ್ರಾರಂಭಿಸಿ — 14 ದಿನ", "ఉచితంగా ప్రారంభించండి — 14 రోజులు"],
   "Sign up yourself — free for 14 days": ["Sign up yourself — free for 14 days", "நீங்களே பதிவு செய்யுங்கள் — 14 நாள் இலவசம்", "खुद साइन अप करें — 14 दिन मुफ़्त", "നിങ്ങൾ തന്നെ രജിസ്റ്റർ ചെയ്യൂ — 14 ദിവസം സൗജന്യം", "ನೀವೇ ನೋಂದಾಯಿಸಿ — 14 ದಿನ ಉಚಿತ", "మీరే నమోదు చేసుకోండి — 14 రోజులు ఉచితం"],
   "Explore Billora": ["Explore Billora", "Billora-வைப் பாருங்கள்", "Billora देखें", "Billora കാണൂ", "Billora ನೋಡಿ", "Billora చూడండి"],
@@ -617,3 +616,22 @@ if ("IntersectionObserver" in window && !reduceMotion) {
 } else {
   revealElements.forEach((element) => element.classList.add("is-visible"));
 }
+
+// Reviews strip: approved reviews from the Billora app (vendhan testimonials.php); the section stays hidden until there are some
+(() => {
+  const track = document.querySelector('[data-reviews]');
+  if (!track) return;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  fetch(track.dataset.reviews).then(r => r.json()).then(j => {
+    const list = (j && j.reviews) || [];
+    if (!list.length) return;
+    const card = r => `<figure class="cw-rv"><div class="cw-rv-stars" aria-label="${r.rating} of 5">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
+      <p>${esc(r.comment)}</p><b>${esc(r.name || 'Billora user')}</b><small>${esc([r.shop, r.city].filter(Boolean).join(' · '))}</small></figure>`;
+    let set = list.map(card).join('');
+    while (list.length && set.length < 4000 && list.length < 4) set += set;   // enough cards to fill the strip
+    const row = track.querySelector('.cw-rv-row');
+    row.innerHTML = set + set;   // twice: the strip loops without a jump
+    row.style.setProperty('--rv-time', Math.max(30, list.length * 9) + 's');
+    track.closest('section').hidden = false;
+  }).catch(() => {});
+})();

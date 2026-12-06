@@ -1,0 +1,6 @@
+• Notifications: a bell at the top shows messages from your shop's admin and from Billora — with photos and files you can open and save
+• Home: a ☰ menu with Filter by, Voice, Refresh, Calculator and Settings
+• Calculator on every screen, with GST; Premium can check a photo of a hand-written sum (✓ right / ✗ wrong)
+• Voice answers for the screen you are on, and asks before opening another one
+• Updates now download and install inside the app
+• Rate Billora from Settings

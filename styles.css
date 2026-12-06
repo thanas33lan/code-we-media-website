@@ -4007,3 +4007,17 @@ html:lang(te) * {
 .cw-ed-cta { display: flex; justify-content: center; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 40px; }
 @media (max-width: 1080px) { .cw-ed-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .cw-ed-grid { grid-template-columns: 1fr; } .cw-ed-line { min-height: 0; } }
+
+/* Reviews from the Billora app (approved by the owner first) — a slow scrolling strip; pauses on hover */
+.cw-reviews { overflow: hidden; }
+.cw-rv-track { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.cw-rv-row { display: flex; gap: 18px; width: max-content; animation: cw-rv-scroll var(--rv-time, 60s) linear infinite; }
+.cw-rv-track:hover .cw-rv-row { animation-play-state: paused; }
+.cw-rv { width: 320px; flex: none; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; box-shadow: 0 10px 30px rgba(0, 31, 67, .06); }
+.cw-rv-stars { color: #f5a524; letter-spacing: 2px; font-size: 18px; }
+.cw-rv p { color: var(--ink); font-size: 15px; line-height: 1.55; margin: 10px 0 14px; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+.cw-rv b { display: block; color: var(--ink); font-family: var(--display); }
+.cw-rv small { color: var(--muted); }
+@keyframes cw-rv-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .cw-rv-row { animation: none; } .cw-rv-track { overflow-x: auto; } }
+@media (max-width: 560px) { .cw-rv { width: 260px; } }
