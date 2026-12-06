@@ -1,0 +1,7 @@
+• Update inside the app: Update now downloads the new version in Billora and installs it — no browser (the first time, allow "Install from this source" once)
+• A red dot on Check for update when a new version is ready
+• Notifications list: app updates show an update sign, other messages a message sign
+• Notifications on the phone show the Billora icon, and a picture: the photo sent, or the Billora banner for app updates
+• Home: a ☰ menu with Filter by, Voice, Refresh, Calculator and Settings
+• Calculator on every screen, with GST; Premium can check a photo of a hand-written sum (✓ right / ✗ wrong)
+• Voice answers for the screen you are on
