@@ -617,9 +617,9 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   revealElements.forEach((element) => element.classList.add("is-visible"));
 }
 
-// Reviews strip: approved reviews from the Billora app (vendhan testimonials.php); the section stays hidden until there are some.
-// Each review: a round picture (first letter), name, shop · town, the words, the stars. Moves right to left by itself
-// (pauses under the mouse / finger); ‹ › step one review.
+// Reviews: approved reviews from the Billora app (vendhan testimonials.php); the section stays hidden until there are some.
+// Each review once, standing still: the shop's logo (else the first letter), name, shop · town, the words, the stars.
+// More than 3 → one row that ‹ › move one review left / right.
 (() => {
   const track = document.querySelector('[data-reviews]');
   if (!track) return;
@@ -629,38 +629,28 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   fetch(track.dataset.reviews).then(r => r.json()).then(j => {
     const list = (j && j.reviews) || [];
     if (!list.length) return;
-    const card = r => { const n = r.name || 'Billora user', h = hue(n);
-      return `<figure class="cw-rv"><span class="cw-rv-av" style="background:linear-gradient(135deg,hsl(${h} 75% 55%),hsl(${(h + 40) % 360} 70% 42%))">${esc(n.trim().charAt(0).toUpperCase())}</span>
-        <b>${esc(n)}</b><small>${esc([r.shop, r.city].filter(Boolean).join(' · '))}</small>
+    const pic = (r, n) => /^https:\/\//.test(r.logo || '') ? `<span class="cw-rv-av logo"><img src="${esc(r.logo)}" alt="${esc(r.shop || n)}" loading="lazy"></span>`
+      : `<span class="cw-rv-av" style="background:linear-gradient(135deg,hsl(${hue(n)} 75% 55%),hsl(${(hue(n) + 40) % 360} 70% 42%))">${esc(n.trim().charAt(0).toUpperCase())}</span>`;
+    const card = r => { const n = r.name || 'Billora user';
+      return `<figure class="cw-rv">${pic(r, n)}<b>${esc(n)}</b><small>${esc([r.shop, r.city].filter(Boolean).join(' · '))}</small>
         <p><span class="cw-rv-q" aria-hidden="true">❝</span> ${esc(r.comment)}</p>
         <div class="cw-rv-stars" aria-label="${r.rating} of 5">${star(1).repeat(r.rating)}${star(0).repeat(5 - r.rating)}</div></figure>`; };
-    let set = list.map(card).join('');
-    while ((set.match(/<figure/g) || []).length < 6) set += set;   // enough cards to fill the strip
     const row = track.querySelector('.cw-rv-row');
-    row.innerHTML = set + set;   // twice: the strip loops without a jump
+    row.innerHTML = list.map(card).join('');
     const sec = track.closest('section');
     sec.hidden = false;
-    const half = () => row.scrollWidth / 2, step = () => (row.firstElementChild ? row.firstElementChild.offsetWidth : 300) + 24;
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let pos = 0, hold = 0, over = false;
-    const wrap = () => { const h = half(); if (h > 0) { while (pos >= h) pos -= h; while (pos < 0) pos += h; } };
-    const tick = () => {
-      if (!still && !over && Date.now() > hold) { pos += 0.45; wrap(); track.scrollLeft = pos; }
-      requestAnimationFrame(tick);
-    };
-    const jump = dir => {
-      hold = Date.now() + 1800; pos = track.scrollLeft;
-      if (dir < 0 && pos < step()) { pos += half(); track.scrollLeft = pos; }
-      if (dir > 0 && pos + step() >= half() * 2 - track.clientWidth) { pos -= half(); track.scrollLeft = pos; }
-      track.scrollTo({ left: pos + dir * step(), behavior: 'smooth' });
-      setTimeout(() => { pos = track.scrollLeft; wrap(); }, 700);
-    };
-    sec.querySelector('.cw-rv-prev').onclick = () => jump(-1);
-    sec.querySelector('.cw-rv-next').onclick = () => jump(1);
-    track.addEventListener('mouseenter', () => { over = true; });
-    track.addEventListener('mouseleave', () => { over = false; pos = track.scrollLeft; });
-    track.addEventListener('touchstart', () => { hold = Date.now() + 1e9; }, { passive: true });
-    track.addEventListener('touchend', () => { setTimeout(() => { pos = track.scrollLeft; wrap(); hold = Date.now() + 1500; }, 400); }, { passive: true });
-    requestAnimationFrame(tick);
+    if (list.length > 3) {
+      sec.classList.add('many');
+      const nav = sec.querySelector('.cw-rv-nav'); nav.hidden = false;
+      const step = () => (row.firstElementChild ? row.firstElementChild.offsetWidth : 300) + 24;
+      const go = dir => {
+        const end = track.scrollWidth - track.clientWidth - 2;
+        if (dir > 0 && track.scrollLeft >= end) return track.scrollTo({ left: 0, behavior: 'smooth' });
+        if (dir < 0 && track.scrollLeft <= 2) return track.scrollTo({ left: end + 2, behavior: 'smooth' });
+        track.scrollBy({ left: dir * step(), behavior: 'smooth' });
+      };
+      nav.querySelector('.cw-rv-prev').onclick = () => go(-1);
+      nav.querySelector('.cw-rv-next').onclick = () => go(1);
+    }
   }).catch(() => {});
 })();
