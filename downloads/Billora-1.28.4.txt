@@ -1,0 +1,7 @@
+• Update inside the app: Update now downloads the new version right in Billora with a progress bar — no browser. Then tap the file in Downloads and Update
+• Notifications list: app updates show an update sign, other messages a message sign; the Billora logo shows on the phone's notification bar
+• Notifications on the phone show the Billora icon, and a picture: the photo sent, or the Billora banner for app updates
+• Home: a ☰ menu with Filter by, Voice, Refresh, Calculator and Settings
+• Calculator on every screen, with GST; Premium can check a photo of a hand-written sum (✓ right / ✗ wrong)
+• Voice answers for the screen you are on
+• Fixed: removed what made Android's Play Protect block the install
