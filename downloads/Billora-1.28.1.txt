@@ -2,5 +2,6 @@
 • Home: a ☰ menu with Filter by, Voice, Refresh, Calculator and Settings
 • Calculator on every screen, with GST; Premium can check a photo of a hand-written sum (✓ right / ✗ wrong)
 • Voice answers for the screen you are on, and asks before opening another one
-• Updates now download and install inside the app
+• Update from inside the app: it shows what is new and downloads the new version
 • Rate Billora from Settings
+• Fixed: removed what made Android's Play Protect block the install
