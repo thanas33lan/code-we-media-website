@@ -1,0 +1,5 @@
+• More tab: settings in short, simple pages — profile, app lock, look, shop, printer, notifications
+• Calculator on prices: tap 🧮 on a rate, amount or price, type 390 − 30% + 18% and Apply
+• Today's reminders: a bold card on Home (red when something is overdue), with + Reminder and + Expense
+• Lock screen: fingerprint and PIN screen now fits every phone, also with large text
+• Widget: a 7-day chart (sales, collected, purchases), today's reminders, and + Bill / + Reminder buttons
