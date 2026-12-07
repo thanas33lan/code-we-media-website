@@ -1,0 +1,3 @@
+• Customer from a photo: snap a visiting card, shop board or flex banner — name, phone, GSTIN and address are filled in
+• Back now returns to the same place on the screen you came from
+• Bill from a photo and expense from a receipt (from 1.33)
