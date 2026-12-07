@@ -1,0 +1,3 @@
+• Expenses button on Home next to + Reminder — opens the Expenses page
+• Sales returns and purchase returns: open a bill or purchase and tap Return items
+• Serial numbers on purchases: a scanned bill fills each unit's serial number, or type them on the line

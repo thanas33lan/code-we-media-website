@@ -1,5 +1,0 @@
-• Sales returns and purchase returns: open a bill or purchase and tap Return items — choose how many go back, the reason, and how the money is settled
-• Bill details: one Share button (bill PDF or receipt picture) and one Print button
-• Edit a supplier's name, phone, GSTIN and address in the app
-• Serial numbers on purchases: a scanned bill fills each unit's serial number (batteries, inverters …), or type them on the line
-• Cleaner Home: Cash & Bank in place of the Expense buttons, and a separate icon for each
