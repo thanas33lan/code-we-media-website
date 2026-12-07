@@ -1,0 +1,3 @@
+• Serial numbers on purchases: each unit is saved on its own line with its serial, like the supplier's bill
+• Purchase lines ask “Has serial numbers?” — the product is remembered and asked again on every bill and purchase
+• A reminder before saving when some serial numbers are still missing
