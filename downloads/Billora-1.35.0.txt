@@ -1,0 +1,4 @@
+• Cash & Bank: open and close the day's cash — any difference is explained and booked, and an alert stays until the day is closed
+• Loans with EMI: the EMI is worked out, reminded daily, weekly or monthly, and booked when paid
+• My stats: tap your photo on Home — time spent, bills made, money collected, top customers
+• HSN search on products: likely HSN codes for the product's name, pick or type your own
