@@ -1,0 +1,4 @@
+• Bill from a photo: snap a hand-written list, chit or WhatsApp order — the AI finds your products and fills the bill
+• Not sure of a line? Pick from likely products, search, or skip — or save now and add them later
+• Expense from a receipt: photo of a bill or UPI screenshot fills the amount, date, paid to and category
+• Calculator fields now show their numbers clearly
