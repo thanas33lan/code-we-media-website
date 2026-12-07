@@ -1,0 +1,5 @@
+• Reports: sales, top products, customers, suppliers and expenses — tap any chart to see what is behind it
+• A product's details: how much sold, who buys it again and again, which supplier and last rate, stock left
+• My profile: date of birth, blood group, phone, emergency contact — and your own ID card
+• App lock set by your admin on the website: lock on, fingerprint or PIN only, reset a forgotten PIN
+• Expenses now open in the app for logins allowed to see them
