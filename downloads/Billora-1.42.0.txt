@@ -1,3 +1,4 @@
+• Discount as a percentage on each product in a bill (tap the item: Discount % or Discount ₹)
 • Edit a saved bill: change items, discount, the customer, or the payment (e.g. Cash → Credit) — tap Edit bill on the bill
 • GST billing can be switched off on the website (Settings → Company & invoice): then the app makes cash bills only, without HSN codes or GST rates
 • Tap the logo at the top for More, with links to your shop website and the website admin login
