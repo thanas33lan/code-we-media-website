@@ -1,3 +1,0 @@
-• Main languages: the shop's two main languages show as buttons wherever you pick a language (Settings → Languages)
-• Every other language is one tap away under "More…" — search by its own name or its English name
-• Send in which language: the main languages first, the rest in a search list
