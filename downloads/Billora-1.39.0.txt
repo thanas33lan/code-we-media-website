@@ -1,0 +1,5 @@
+• Product photos: take a new picture with the camera or pick one from the gallery
+• Enter your licence key in the app (Settings → Licence, or on the lock screen)
+• Settings like the website: Company & invoice, WhatsApp messages, Expense categories, Users and Languages
+• Add, edit and switch off logins in the app, and limit a login to its own customers, suppliers and products
+• Languages from all over the world: app screens, bills, messages and receipts in each customer's language
