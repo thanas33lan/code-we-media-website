@@ -1,2 +1,0 @@
-• Discount on each product is now a percentage: type 10 for 10 % off (₹1000 → ₹100 off). No % sign needed — the same as on the website bill form
-• Editing a saved bill shows each product's discount as its percentage; the amount stays the same unless you change it
