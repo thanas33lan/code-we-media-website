@@ -1,2 +1,0 @@
-• Searching a customer, supplier or product that is not there? Tap "Create new" — it opens with the name you typed and is used straight away (bills, purchases, and the Customers, Suppliers and Stock lists)
-• Notifications: Mark all as read
