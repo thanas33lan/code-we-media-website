@@ -1,7 +1,7 @@
 # The ONE download place of the Billora Android app.
 #   https://codewemedia.com/downloads/billora  → always the newest Billora-x.y.z.apk in this folder (latest.php).
 #   (No .apk at the end on purpose: the Hostinger CDN caches .apk addresses, so that link could hand out an old version.)
-#   billora.apk (old links) goes the same way.
+#   billora.apk (old links) and deleted older versions (Billora-1.43.0.apk) go the same way.
 # New version: upload Billora-x.y.z.apk here (not in git) and delete the older one. Every site and page links to /downloads/billora.
 AddType application/vnd.android.package-archive .apk
 Options -Indexes
@@ -10,6 +10,9 @@ Options -Indexes
   RewriteRule ^billora/?$ latest.php [L]
   RewriteRule ^latest/?$ latest.php [L]
   RewriteRule ^billora\.apk$ billora [R=302,L]
+  # An older version's link (Billora-1.43.0.apk after it was deleted): send the newest instead of a 404.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^Billora-[0-9.]+\.apk$ latest.php [L]
 </IfModule>
 <IfModule mod_headers.c>
   <FilesMatch "\.apk$">
