@@ -11,7 +11,7 @@ foreach (glob(__DIR__ . '/Billora-*.apk') ?: [] as $f) {
 }
 header('Cache-Control: no-store');
 if ($best === null) { http_response_code(404); header('Content-Type: text/plain; charset=utf-8'); exit("The app is being updated. Please try again in a few minutes.\n"); }
-$url = 'https://' . ($_SERVER['HTTP_HOST'] ?? 'codewemedia.com') . '/downloads/' . rawurlencode(basename($best));
+$url = 'https://' . ($_SERVER['HTTP_HOST'] ?? 'codewemedia.com') . '/downloads/' . rawurlencode(basename($best)) . '?s=' . filesize($best);   // ?s=: a fresh address per upload, so a phone never reuses an old cached answer
 if (isset($_GET['info'])) {
     header('Content-Type: application/json'); header('Access-Control-Allow-Origin: *');
     $txt = __DIR__ . '/Billora-' . $bestV . '.txt';
