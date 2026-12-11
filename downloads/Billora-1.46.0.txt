@@ -1,3 +1,0 @@
-• Route staff: Collections tab shows cash and online totals (UPI · Cheque · Bank), verified and awaiting, with Cash › / Online › lists per customer
-• Cash in hand with a Hand over button — the office confirms it
-• Collections sent back by the office show under Needs correction: fix and send again

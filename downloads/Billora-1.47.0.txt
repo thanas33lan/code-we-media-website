@@ -1,0 +1,4 @@
+• Route staff: from Start Day to End Day the app shares your location with the office (an "On duty" notification shows while it does)
+• Leaving a shop you checked in at checks you out by itself
+• No signal? Collections, quotations and cash handovers are kept on the phone and upload by themselves; today's plan still opens
+• Me tab: your rank for the month — collection, visits, overdue reduced and proof
