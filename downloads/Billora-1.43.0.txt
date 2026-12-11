@@ -1,4 +1,0 @@
-• Discount on each product right on the bill row: type 5% for a percentage, or 5 for ₹5 (the whole-bill discount is still there)
-• Edit a saved bill: change items, discount, the customer, or the payment (e.g. Cash → Credit) — tap Edit bill on the bill
-• GST billing can be switched off on the website (Settings → App): then the app makes cash bills only, without HSN codes or GST rates
-• Tap the logo at the top for More, with links to your shop website and the website admin login
