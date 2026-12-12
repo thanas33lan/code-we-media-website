@@ -1,0 +1,2 @@
+• Scan the QR or serial number on a battery: its product opens, with when you bought that unit or which bill it was sold on
+• Scan it while billing and the serial number goes on the bill by itself
