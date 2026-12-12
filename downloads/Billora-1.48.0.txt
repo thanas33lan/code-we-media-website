@@ -1,0 +1,5 @@
+• Bills: choose the bill date on GST and cash bills, also when you edit a saved bill
+• Not finished? Bills, purchases and payments now keep themselves on the phone until you save or delete them
+• Loans: with or without interest, daily / weekly / monthly instalments, what is paid, left and overdue, and a reminder before each one
+• Supplier bills in instalments: each instalment is taken off what you owe the supplier
+• Profile photo: crop, zoom and rotate it to a square
