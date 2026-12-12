@@ -1,0 +1,3 @@
+• Purchase prices now show with GST everywhere, the same as on the supplier's bill
+• New purchase: type the rate with GST, the rate before GST or the amount — the others are worked out
+• Changing a saved purchase no longer moves its total by a few paise
