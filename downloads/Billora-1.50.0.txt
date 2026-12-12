@@ -1,0 +1,2 @@
+• Updating is easier: the button shows how much is downloaded (percentage and bar), then changes to Install
+• Install it now or later — it waits on the phone, and the file is removed once it is installed

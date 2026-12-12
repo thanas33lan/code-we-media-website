@@ -1,4 +1,0 @@
-• Order sheets: low and sold-out products by supplier — tick them, set how much, and send the order sheet PDF to the supplier
-• Add more products to an order that is still open, and see all orders made
-• Unfinished order sheets keep themselves on the phone
-• Roles & privileges in the app (Settings → Users): the admin chooses what each role may do on the website and in the app
