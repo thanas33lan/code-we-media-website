@@ -1,4 +1,0 @@
-• Add photos to any payment, received or given, for customers and suppliers: signed receipt, G-Pay or bank screenshot
-• Adding a photo now asks Normal or Document. Document finds the paper, straightens it and removes shadows, like a scanner
-• The scanner also works for bill photos, supplier bills, expense receipts and route proofs, even without internet
-• Supplier dues on Reminders also show the total due, not only the overdue part
