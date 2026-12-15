@@ -1,0 +1,5 @@
+• New Home: big Collect and Bill buttons in front. Collect opens your customers; Bill asks cash bill, GST invoice, quotation, proforma or delivery challan
+• Reminders: press Done to enter the payment with cash / UPI and a photo. It goes into the ledger and the receipt is ready to share. You can also change the due date
+• Every figure on Home opens its own report with a chart: download Excel, PDF or the chart picture, print or share
+• New design for customers, suppliers, bills and products, with more options behind the + button. Serial numbers in stock show on the product
+• Sort button on every list. The website has all of this too

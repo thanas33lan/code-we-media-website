@@ -1,4 +1,0 @@
-• Serial numbers on the product: when "Has serial numbers" is Yes, add each unit's number in New or Edit product
-• Scan the QR or barcode, take a photo of the label, or pick photos from the gallery. The phone reads the number itself
-• After adding such a product, purchases and bills ask which serial number, and show the ones to tap
-• The same is on the website
