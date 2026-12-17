@@ -1,0 +1,4 @@
+Receive payment by UPI: the app shows your QR with the amount already in it, for Google Pay, PhonePe, Paytm and others
+Billora reads the money received message of your UPI app and asks you to save the payment: More, UPI money received
+Send the QR to the customer: the app first asks which UPI ID gets the money
+Customer and supplier pages: Bills and Ledger are now clear tabs
