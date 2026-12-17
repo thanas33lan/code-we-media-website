@@ -1,0 +1,4 @@
+New look for the buttons on every screen: clean, flat and easy to read
+Collect and Bill on Home now show a clear icon
+Call, WhatsApp, Reminder and Edit are calm icon buttons of one style
+Bottom bar names no longer overlap in Tamil on small phones

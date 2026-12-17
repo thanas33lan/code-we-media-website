@@ -1,4 +1,0 @@
-New bill: when a customer with old dues pays, the app asks if the money is for this bill or for the old dues
-Ledger: tap the pencil to correct money already collected or paid, also what was paid at billing
-New purchase: add the supplier's bill by camera, gallery or PDF, and a photo of the payment receipt or G-Pay screenshot
-No more box inside the search bars while typing
