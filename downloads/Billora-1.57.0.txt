@@ -1,4 +1,0 @@
-• Edit purchases that have serial numbers: change quantity or rate, and correct, add or remove a serial number. Stock and totals follow
-• New pencil button at the top of a purchase bill, so Edit is easy to find
-• The purchase bill shows the serial numbers of each product
-• A serial number that is already sold stays on its purchase, so it can't be removed by mistake
